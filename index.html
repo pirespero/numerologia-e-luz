@@ -220,10 +220,6 @@ section{padding:76px 0}
 }
 .plan li:last-child{border-bottom:none}
 .plan li::before{content:"✦";position:absolute;left:0;color:var(--gold);font-size:.7rem;top:11px}
-.price-box{text-align:center;margin-bottom:18px}
-.price-box .label{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
-.price-box .price{font-family:'Cormorant Garamond',serif;font-size:2.4rem;color:var(--purple)}
-.plan.featured .price-box .price{color:var(--gold-light)}
 .plan .btn{justify-content:center}
 .plan.featured .btn-line{border-color:var(--gold-light);color:var(--ivory)}
 
@@ -300,6 +296,7 @@ footer small{display:block;opacity:.55;font-size:.78rem;margin-top:14px;font-wei
       <a href="#pacotes" data-i18n="nav_plans">Cartas</a>
       <a href="#voucher" data-i18n="nav_voucher">Presente</a>
       <a href="#como" data-i18n="nav_how">Como funciona</a>
+      <a href="/dash/" data-i18n="nav_dash">Atalhos</a>
     </nav>
     <div class="lang-toggle" role="group" aria-label="Idioma / Idioma / Language">
       <button id="btn-pt" class="active" onclick="setLang('pt')" aria-label="Português (Brasil)"><span class="flag" aria-hidden="true">🇧🇷</span>PT</button>
@@ -467,10 +464,6 @@ footer small{display:block;opacity:.55;font-size:.78rem;margin-top:14px;font-wei
           <li data-i18n="pl1_i8">Ciclo pessoal atual</li>
           <li data-i18n="pl1_i9">Interpretação detalhada em PDF</li>
         </ul>
-        <div class="price-box">
-          <p class="label" data-i18n="pl_invest">Investimento</p>
-          <p class="price" data-price="essencial">R$ 147</p>
-        </div>
         <a class="btn btn-line wa-plan" data-plan="Essencial" href="#" target="_blank" rel="noopener" data-i18n="pl_cta">Solicitar pelo WhatsApp</a>
       </div>
 
@@ -490,10 +483,6 @@ footer small{display:block;opacity:.55;font-size:.78rem;margin-top:14px;font-wei
           <li data-i18n="pl2_i8">Relacionamentos e compatibilidades</li>
           <li data-i18n="pl2_i9">Relatório completo em PDF</li>
         </ul>
-        <div class="price-box">
-          <p class="label" data-i18n="pl_invest">Investimento</p>
-          <p class="price" data-price="completa">R$ 297</p>
-        </div>
         <a class="btn btn-line wa-plan" data-plan="Completa" href="#" target="_blank" rel="noopener" data-i18n="pl_cta">Solicitar pelo WhatsApp</a>
       </div>
 
@@ -511,10 +500,6 @@ footer small{display:block;opacity:.55;font-size:.78rem;margin-top:14px;font-wei
           <li data-i18n="pl3_i7">Clareza para decisões e próximos passos</li>
           <li data-i18n="pl3_i8">Relatório exclusivo em PDF</li>
         </ul>
-        <div class="price-box">
-          <p class="label" data-i18n="pl_invest">Investimento</p>
-          <p class="price" data-price="premium">R$ 497</p>
-        </div>
         <a class="btn btn-line wa-plan" data-plan="Premium + Sessão" href="#" target="_blank" rel="noopener" data-i18n="pl_cta">Solicitar pelo WhatsApp</a>
       </div>
     </div>
@@ -576,7 +561,7 @@ footer small{display:block;opacity:.55;font-size:.78rem;margin-top:14px;font-wei
       <h2 class="sec-title" data-i18n="bio_title">Anahí Picerno</h2>
       <p class="bio-loc">
         <span aria-hidden="true">✦</span>
-        <span data-i18n="bio_loc">Numeróloga · Trancoso, Bahia</span>
+        <span data-i18n="bio_loc">Numeróloga</span>
       </p>
     </div>
     <div class="bio-text" id="bio-text"></div>
@@ -606,15 +591,20 @@ const WHATSAPP = "5571984911898";
 const EMAIL = "anipicerno@gmail.com";
 
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-if (window.location.hash) {
+const initialHash = window.location.hash;
+const initialTarget = initialHash ? document.getElementById(initialHash.slice(1)) : null;
+if (initialHash && !initialTarget) {
   history.replaceState(null, '', window.location.pathname + window.location.search);
 }
-window.addEventListener('load', () => window.scrollTo(0, 0));
+window.addEventListener('load', () => {
+  if (initialTarget) initialTarget.scrollIntoView();
+  else window.scrollTo(0, 0);
+});
 
 /* ───────────────── i18n ───────────────── */
 const I18N = {
 pt:{
- nav_about:"A Numerologia", nav_bio:"Sobre Anahí", nav_calc:"Cálculo grátis", nav_plans:"Cartas", nav_voucher:"Presente", nav_how:"Como funciona",
+ nav_about:"A Numerologia", nav_bio:"Sobre Anahí", nav_calc:"Cálculo grátis", nav_plans:"Cartas", nav_voucher:"Presente", nav_how:"Como funciona", nav_dash:"Atalhos",
  hero_luz:"e Luz",
  hero_sub:"Seu nome e sua data de nascimento guardam um mapa. A <strong>Numerologia Pitagórica</strong> traduz esses números em autoconhecimento, clareza e propósito.",
  hero_cta1:"Calcule grátis seus números", hero_cta2:"Conheça as cartas",
@@ -630,12 +620,11 @@ pt:{
  calc_date_label:"Data de nascimento", calc_btn:"✦ Revelar meus números",
  calc_date_hint:"Dia, mês e ano — ex.: 15 / 05 / 1985.",
  aria_day:"Dia", aria_month:"Mês", aria_year:"Ano",
- bio_eyebrow:"Sobre", bio_title:"Anahí Picerno", bio_loc:"Numeróloga · Trancoso, Bahia",
+ bio_eyebrow:"Sobre", bio_title:"Anahí Picerno", bio_loc:"Numeróloga",
  bio:["Meu caminho para a Numerologia não aconteceu por acaso; foi uma resposta a algo que sempre existiu dentro de mim.",
  "Há quatro anos iniciei minha formação com uma numeróloga na Argentina. Naquela época eu buscava ferramentas para compreender melhor meu propósito de vida, mas logo percebi que a Numerologia era muito mais do que o estudo dos números: era uma linguagem que fazia sentido para mim de forma natural, uma maneira de compreender a energia e os ciclos das pessoas.",
  "Durante minha formação, descobri que possuía uma sensibilidade especial para essa área. O que para muitos é uma técnica, para mim tornou-se uma vocação e uma missão de vida. A cada mapa numerológico realizado, sentia a confirmação de que esse conhecimento havia chegado até mim por um motivo maior.",
- "Com o passar do tempo, a própria Numerologia começou a me mostrar novos caminhos. Por meio dos estudos, das sincronicidades e dos sinais que fui recebendo, compreendi que o Brasil era o melhor lugar para desenvolver e compartilhar esse dom. Foi assim que cheguei a Trancoso, um lugar cuja energia, natureza e espiritualidade tocaram profundamente meu coração.",
- "Hoje vivo aqui porque sinto que este destino faz parte da minha trajetória. Trancoso me permite trabalhar de forma autêntica, ajudando pessoas a conhecerem melhor a si mesmas, descobrirem seus talentos e compreenderem os ciclos que estão vivendo.",
+ "Com o passar do tempo, a própria Numerologia começou a me mostrar novos caminhos. Por meio dos estudos e das sincronicidades, compreendi que esse conhecimento fazia parte da minha trajetória. Hoje, dedico-me a ajudar pessoas a conhecerem melhor a si mesmas, descobrirem seus talentos e compreenderem os ciclos que estão vivendo.",
  "A Numerologia transformou a minha vida, e meu propósito é compartilhar essa ferramenta para que outras pessoas também encontrem clareza, direção e confiança em seus próprios caminhos."],
  r_destiny:"Número de Destino", r_expression:"Número de Expressão",
  r_destiny_h:"Seu Destino", r_expression_h:"Sua Expressão", r_karmic_h:"Lições Kármicas",
@@ -645,7 +634,7 @@ pt:{
  calc_note:"✦ Cálculo pelo método pitagórico. Seus dados não são armazenados — tudo acontece aqui, no seu navegador.",
  plans_eyebrow:"Cartas numerológicas", plans_title:"Escolha a profundidade da sua jornada",
  plans_intro:"Cada carta é elaborada pessoalmente, número por número, e entregue em PDF. Nada de relatórios automáticos.",
- pl_invest:"Investimento", pl_cta:"Solicitar pelo WhatsApp",
+ pl_cta:"Solicitar pelo WhatsApp",
  pl1_tag:"Primeiro passo", pl1_name:"Carta Essencial",
  pl1_i1:"Número de Destino", pl1_i2:"Número da Alma", pl1_i3:"Número da Personalidade",
  pl1_i4:"Número de Expressão", pl1_i5:"Missão de Vida", pl1_i6:"Talentos e potenciais naturais",
@@ -681,10 +670,9 @@ pt:{
  email_plan_label:"Solicitar por e-mail", email_result_label:"Pedir por e-mail",
  email_subj_plan:"Carta {plan} — Numerologia e Luz",
  email_subj_result:"Minha Carta Numerológica — Numerologia e Luz",
- prices:{essencial:"R$ 147",completa:"R$ 297",premium:"R$ 497"}
 },
 es:{
- nav_about:"La Numerología", nav_bio:"Sobre Anahí", nav_calc:"Cálculo gratis", nav_plans:"Cartas", nav_voucher:"Regalo", nav_how:"Cómo funciona",
+ nav_about:"La Numerología", nav_bio:"Sobre Anahí", nav_calc:"Cálculo gratis", nav_plans:"Cartas", nav_voucher:"Regalo", nav_how:"Cómo funciona", nav_dash:"Accesos",
  hero_luz:"y Luz",
  hero_sub:"Tu nombre y tu fecha de nacimiento guardan un mapa. La <strong>Numerología Pitagórica</strong> traduce esos números en autoconocimiento, claridad y propósito.",
  hero_cta1:"Calculá gratis tus números", hero_cta2:"Conocé las cartas",
@@ -700,12 +688,11 @@ es:{
  calc_date_label:"Fecha de nacimiento", calc_btn:"✦ Revelar mis números",
  calc_date_hint:"Día, mes y año — ej.: 15 / 05 / 1985.",
  aria_day:"Día", aria_month:"Mes", aria_year:"Año",
- bio_eyebrow:"Sobre", bio_title:"Anahí Picerno", bio_loc:"Numeróloga · Trancoso, Bahía",
+ bio_eyebrow:"Sobre", bio_title:"Anahí Picerno", bio_loc:"Numeróloga",
  bio:["Mi camino hacia la numerología no fue una casualidad, sino una respuesta a algo que siempre estuvo dentro de mí.",
  "Hace cuatro años comencé mi formación con una numeróloga en Argentina. Aunque en ese momento estaba buscando herramientas para comprender mejor mi propósito de vida, muy pronto descubrí que la numerología era mucho más que un estudio de números: era un lenguaje que me resultaba familiar, una forma natural de interpretar la energía y los ciclos de las personas.",
  "Durante mi aprendizaje entendí que tenía una sensibilidad especial para esta disciplina. Lo que para otros era una técnica, para mí se convirtió en una vocación y en una misión de servicio. Cada carta numerológica que realizaba confirmaba que este conocimiento había llegado a mi vida por una razón.",
- "Con el tiempo, la propia numerología comenzó a mostrarme nuevos caminos. A través de mis estudios, de las sincronías y de las señales que fui encontrando, comprendí que Brasil era el lugar ideal para desarrollar este don. Fue así como llegué a Trancoso, un lugar cuya energía, naturaleza y conexión espiritual resonaron profundamente conmigo.",
- "Hoy vivo aquí porque siento que este destino forma parte de mi camino. Trancoso me permite trabajar desde la autenticidad, acompañando a personas que buscan conocerse mejor, descubrir sus talentos y comprender los ciclos que atraviesan.",
+ "Con el tiempo, la propia numerología comenzó a mostrarme nuevos caminos. A través de mis estudios y de las sincronías, comprendí que este conocimiento formaba parte de mi camino. Hoy me dedico a acompañar a personas que buscan conocerse mejor, descubrir sus talentos y comprender los ciclos que atraviesan.",
  "La numerología transformó mi vida, y mi propósito es compartir esta herramienta para que otras personas también puedan encontrar claridad, dirección y confianza en su propio camino."],
  r_destiny:"Número de Destino", r_expression:"Número de Expresión",
  r_destiny_h:"Tu Destino", r_expression_h:"Tu Expresión", r_karmic_h:"Lecciones Kármicas",
@@ -715,7 +702,7 @@ es:{
  calc_note:"✦ Cálculo por el método pitagórico. Tus datos no se almacenan — todo sucede acá, en tu navegador.",
  plans_eyebrow:"Cartas numerológicas", plans_title:"Elegí la profundidad de tu camino",
  plans_intro:"Cada carta se elabora personalmente, número por número, y se entrega en PDF. Nada de informes automáticos.",
- pl_invest:"Inversión", pl_cta:"Solicitar por WhatsApp",
+ pl_cta:"Solicitar por WhatsApp",
  pl1_tag:"Primer paso", pl1_name:"Carta Esencial",
  pl1_i1:"Número de Destino", pl1_i2:"Número del Alma", pl1_i3:"Número de Personalidad",
  pl1_i4:"Número de Expresión", pl1_i5:"Misión de Vida", pl1_i6:"Talentos y potenciales naturales",
@@ -751,11 +738,10 @@ es:{
  email_plan_label:"Solicitar por mail", email_result_label:"Pedir por mail",
  email_subj_plan:"Carta {plan} — Numerología y Luz",
  email_subj_result:"Mi Carta Numerológica — Numerología y Luz",
- prices:{essencial:"AR$ 41.000",completa:"AR$ 83.000",premium:"AR$ 139.000"},
  plan_names:{"Essencial":"Esencial","Completa":"Completa","Premium + Sessão":"Premium + Sesión"}
 },
 en:{
- nav_about:"Numerology", nav_bio:"About Anahí", nav_calc:"Free reading", nav_plans:"Charts", nav_voucher:"Gift", nav_how:"How it works",
+ nav_about:"Numerology", nav_bio:"About Anahí", nav_calc:"Free reading", nav_plans:"Charts", nav_voucher:"Gift", nav_how:"How it works", nav_dash:"Quick links",
  hero_luz:"& Light",
  hero_sub:"Your name and date of birth hold a map. <strong>Pythagorean Numerology</strong> translates these numbers into self-knowledge, clarity and purpose.",
  hero_cta1:"Calculate your numbers free", hero_cta2:"Explore the charts",
@@ -771,12 +757,11 @@ en:{
  calc_date_label:"Date of birth", calc_btn:"✦ Reveal my numbers",
  calc_date_hint:"Day, month and year — e.g.: 15 / 05 / 1985.",
  aria_day:"Day", aria_month:"Month", aria_year:"Year",
- bio_eyebrow:"About", bio_title:"Anahí Picerno", bio_loc:"Numerologist · Trancoso, Brazil",
+ bio_eyebrow:"About", bio_title:"Anahí Picerno", bio_loc:"Numerologist",
  bio:["My path to Numerology did not happen by chance; it was a response to something that had always lived within me.",
  "Four years ago I began my training with a numerologist in Argentina. At the time I was looking for tools to better understand my life purpose, but I soon realized that Numerology was much more than the study of numbers: it was a language that made sense to me naturally, a way of understanding the energy and the cycles of people.",
  "During my training, I discovered that I had a special sensitivity for this field. What for many is a technique became, for me, a vocation and a life mission. With each numerology chart I created, I felt the confirmation that this knowledge had come to me for a greater reason.",
- "Over time, Numerology itself began to show me new paths. Through my studies, the synchronicities and the signs I kept receiving, I understood that Brazil was the best place to develop and share this gift. That is how I came to Trancoso, a place whose energy, nature and spirituality deeply touched my heart.",
- "Today I live here because I feel that this destiny is part of my journey. Trancoso allows me to work authentically, helping people to know themselves better, discover their talents and understand the cycles they are living through.",
+ "Over time, Numerology itself began to show me new paths. Through my studies and the synchronicities I experienced, I understood that this knowledge was part of my journey. Today, I dedicate myself to helping people know themselves better, discover their talents and understand the cycles they are moving through.",
  "Numerology transformed my life, and my purpose is to share this tool so that other people can also find clarity, direction and confidence on their own paths."],
  r_destiny:"Destiny Number", r_expression:"Expression Number",
  r_destiny_h:"Your Destiny", r_expression_h:"Your Expression", r_karmic_h:"Karmic Lessons",
@@ -786,7 +771,7 @@ en:{
  calc_note:"✦ Calculated with the Pythagorean method. Your data is not stored — everything happens right here, in your browser.",
  plans_eyebrow:"Numerology charts", plans_title:"Choose the depth of your journey",
  plans_intro:"Each chart is created personally, number by number, and delivered as a PDF. No automated reports.",
- pl_invest:"Investment", pl_cta:"Request via WhatsApp",
+ pl_cta:"Request via WhatsApp",
  pl1_tag:"First step", pl1_name:"Essential Chart",
  pl1_i1:"Destiny Number", pl1_i2:"Soul Number", pl1_i3:"Personality Number",
  pl1_i4:"Expression Number", pl1_i5:"Life Mission", pl1_i6:"Natural talents and potential",
@@ -822,7 +807,6 @@ en:{
  email_plan_label:"Request by email", email_result_label:"Request by email",
  email_subj_plan:"{plan} Chart — Numerologia e Luz",
  email_subj_result:"My Numerology Chart — Numerologia e Luz",
- prices:{essencial:"R$ 147",completa:"R$ 297",premium:"R$ 497"},
  plan_names:{"Essencial":"Essential","Completa":"Complete","Premium + Sessão":"Premium + Session"}
 }
 };
@@ -948,9 +932,6 @@ function setLang(l){
   document.querySelectorAll('[data-i18n-aria]').forEach(el=>{
     const k = el.getAttribute('data-i18n-aria');
     if(t[k]) el.setAttribute('aria-label', t[k]);
-  });
-  document.querySelectorAll('[data-price]').forEach(el=>{
-    el.textContent = t.prices[el.getAttribute('data-price')];
   });
   // Biografia (parágrafos)
   const bioBox = document.getElementById('bio-text');
