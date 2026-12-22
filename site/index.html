@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Numerologia e Luz — Autoconhecimento através dos números</title>
+<meta name="description" content="Descubra seu Número de Destino e de Expressão gratuitamente. Numerologia Pitagórica: cartas numerológicas personalizadas em português e espanhol.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Karla:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#FBF6EE;
+  --ivory-2:#F5EDE0;
+  --purple:#3A2A5D;
+  --purple-deep:#2A1E45;
+  --gold:#B6893A;
+  --gold-light:#D7B878;
+  --lavender:#C7B8E8;
+  --lavender-soft:#EAE3F6;
+  --text:#4A3D66;
+  --line:rgba(182,137,58,.35);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Karla',sans-serif;
+  background:var(--ivory);
+  color:var(--text);
+  line-height:1.65;
+  font-size:17px;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;color:var(--purple);font-weight:500}
+a{color:var(--purple)}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+
+/* ───── header ───── */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,246,238,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:30px;height:30px}
+.brand-name{font-family:'Cormorant Garamond',serif;font-size:1.25rem;letter-spacing:.14em;color:var(--purple);text-transform:uppercase;white-space:nowrap}
+.brand-name em{font-style:normal;color:var(--gold)}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--text)}
+.nav-links a:hover{color:var(--gold)}
+.lang-toggle{display:flex;gap:6px;border:1px solid var(--line);border-radius:99px;padding:4px;background:var(--ivory)}
+.lang-toggle button{
+  display:flex;align-items:center;gap:6px;
+  background:none;border:none;padding:7px 12px;border-radius:99px;
+  font-size:.82rem;font-weight:600;letter-spacing:.04em;color:var(--text);
+  transition:background .2s ease,color .2s ease;
+}
+.lang-toggle button .flag{font-size:1.15rem;line-height:1}
+.lang-toggle button.active{background:var(--purple);color:var(--ivory)}
+.lang-toggle button:not(.active):hover{background:var(--lavender-soft)}
+@media(max-width:760px){.nav-links a{display:none}}
+
+/* ───── hero ───── */
+.hero{text-align:center;padding:72px 24px 84px;position:relative;overflow:hidden}
+.hero .ornament{margin-bottom:26px}
+.hero h1{
+  font-size:clamp(2.6rem,7vw,4.6rem);
+  letter-spacing:.06em;text-transform:uppercase;line-height:1.05;
+}
+.hero h1 .luz{color:var(--gold);font-style:italic;text-transform:none;letter-spacing:.02em}
+.hero .divider{display:flex;align-items:center;gap:14px;justify-content:center;margin:22px 0;color:var(--gold)}
+.hero .divider::before,.hero .divider::after{content:"";height:1px;width:72px;background:var(--gold)}
+.hero .sub{max-width:560px;margin:0 auto;font-size:1.08rem;font-weight:300}
+.hero .sub strong{color:var(--purple);font-weight:600}
+.hero .cta-row{margin-top:38px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.bg-num{
+  position:absolute;font-family:'Cormorant Garamond',serif;
+  color:var(--purple);opacity:.05;font-size:11rem;pointer-events:none;user-select:none;line-height:1;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:14px 30px;border-radius:99px;border:none;
+  font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;
+  text-decoration:none;transition:transform .2s ease,box-shadow .2s ease;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--purple);color:var(--ivory);box-shadow:0 8px 24px rgba(58,42,93,.25)}
+.btn-gold:hover{box-shadow:0 12px 30px rgba(58,42,93,.35)}
+.btn-line{background:none;border:1px solid var(--gold);color:var(--purple)}
+.btn-email{margin-top:10px;background:none;border:1px solid var(--gold);color:var(--purple);width:100%;justify-content:center}
+.btn-email::before{content:"✉";margin-right:8px;font-size:.95em}
+.plan.featured .btn-email{border-color:var(--gold-light);color:var(--ivory)}
+#email-result{margin-top:10px}
+
+/* ───── sections ───── */
+section{padding:76px 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--purple);background:var(--lavender-soft);
+  padding:7px 18px;border-radius:99px;margin-bottom:18px;
+}
+.sec-title{font-size:clamp(1.9rem,4vw,2.7rem);letter-spacing:.04em;margin-bottom:14px}
+.sec-intro{max-width:620px;font-weight:300;font-size:1.05rem}
+.center{text-align:center}
+.center .sec-intro{margin:0 auto}
+
+/* o que é */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:52px}
+@media(max-width:760px){.pillars{grid-template-columns:1fr}}
+.pillar{border-top:1px solid var(--line);padding-top:24px}
+.pillar .glyph{color:var(--gold);margin-bottom:14px}
+.pillar h3{font-size:1.4rem;margin-bottom:8px}
+.pillar p{font-size:.95rem;font-weight:300}
+
+/* ───── calculadora ───── */
+#calculadora{background:linear-gradient(180deg,var(--ivory) 0%,var(--lavender-soft) 50%,var(--ivory) 100%)}
+.calc-card{
+  max-width:680px;margin:48px auto 0;
+  background:#FFFDF9;border:1px solid var(--line);border-radius:22px;
+  padding:44px 40px;box-shadow:0 18px 50px rgba(58,42,93,.10);
+}
+@media(max-width:560px){.calc-card{padding:32px 22px}}
+.field{margin-bottom:22px}
+.field label{display:block;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--purple);margin-bottom:8px}
+.field input{
+  width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:12px;
+  background:var(--ivory);font-family:'Karla',sans-serif;font-size:1rem;color:var(--text);
+}
+.field input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.date-row{display:flex;align-items:center;gap:10px}
+.date-row input{text-align:center;letter-spacing:.08em}
+.date-row #dia,.date-row #mes{flex:1}
+.date-row #ano{flex:1.6}
+.date-sep{color:var(--gold);font-size:1.2rem;font-family:'Cormorant Garamond',serif}
+.field .hint{font-size:.8rem;opacity:.65;margin-top:6px;font-weight:300}
+.calc-card .btn{width:100%;justify-content:center;margin-top:6px}
+
+/* resultado — elemento assinatura: círculo numerológico */
+#resultado{display:none;margin-top:44px;text-align:center;scroll-margin-top:84px}
+#resultado.show{display:block;animation:rise .6s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){
+  #resultado.show{animation:none}
+  .btn,.btn:hover{transition:none;transform:none}
+  html{scroll-behavior:auto}
+}
+.num-circles{display:flex;gap:36px;justify-content:center;flex-wrap:wrap;margin-bottom:8px}
+.num-circle{width:200px}
+.num-circle .ring{
+  width:150px;height:150px;margin:0 auto 14px;border-radius:50%;
+  border:1px solid var(--gold);position:relative;
+  display:flex;align-items:center;justify-content:center;
+}
+.num-circle .ring::before{
+  content:"";position:absolute;inset:9px;border-radius:50%;
+  border:1px dotted var(--gold-light);
+}
+.num-circle .ring .n{font-family:'Cormorant Garamond',serif;font-size:4rem;color:var(--purple);line-height:1}
+.num-circle .ring .star{position:absolute;top:-9px;left:50%;transform:translateX(-50%);color:var(--gold);background:#FFFDF9;padding:0 5px;font-size:.85rem}
+.num-circle h4{font-family:'Karla',sans-serif;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.num-circle .clave{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--purple);font-size:1.15rem;margin-top:4px}
+.dest-card{
+  max-width:600px;margin:30px auto 0;text-align:left;
+  background:var(--lavender-soft);border:1px solid var(--line);border-radius:18px;
+  padding:28px 30px;
+}
+@media(max-width:560px){.dest-card{padding:22px 20px}}
+.dest-card .mision{font-weight:400;font-size:1.05rem;color:var(--purple);text-align:center;margin-bottom:22px}
+.dest-card .mis-label{display:block;font-family:'Karla',sans-serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.dd-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:480px){.dd-grid{grid-template-columns:1fr;gap:18px}}
+.dd-col h6{font-family:'Karla',sans-serif;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600;margin-bottom:10px}
+.dd-col.gifts h6{color:var(--gold)}
+.dd-col.challenges h6{color:#9b7fb8}
+.dd-col ul{list-style:none}
+.dd-col li{font-size:.92rem;font-weight:300;padding:5px 0 5px 18px;position:relative}
+.dd-col.gifts li::before{content:"+";position:absolute;left:0;color:var(--gold);font-weight:600}
+.dd-col.challenges li::before{content:"–";position:absolute;left:2px;color:#9b7fb8;font-weight:600}
+.dest-card .leccion{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-weight:300;text-align:center}
+.dest-card .lec-label{display:block;font-family:'Karla',sans-serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:5px}
+.interp{max-width:560px;margin:24px auto 0;font-weight:300}
+.interp h5{font-family:'Cormorant Garamond',serif;color:var(--purple);font-size:1.35rem;margin:20px 0 4px}
+.karmic{margin-top:26px}
+.karmic .chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.karmic .chip{
+  width:42px;height:42px;border-radius:50%;border:1px solid var(--lavender);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--purple);background:var(--lavender-soft);
+}
+.result-cta{margin-top:34px;padding-top:28px;border-top:1px solid var(--line)}
+.result-cta p{font-weight:300;margin-bottom:18px}
+.calc-note{font-size:.78rem;opacity:.6;margin-top:26px;text-align:center;font-weight:300}
+
+/* ───── pacotes ───── */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:52px;align-items:stretch}
+@media(max-width:900px){.plans{grid-template-columns:1fr;max-width:480px;margin-left:auto;margin-right:auto}}
+.plan{
+  background:#FFFDF9;border:1px solid var(--line);border-radius:20px;
+  padding:36px 30px;display:flex;flex-direction:column;position:relative;
+}
+.plan.featured{background:var(--purple);border-color:var(--purple)}
+.plan.featured h3,.plan.featured li{color:var(--ivory)}
+.plan.featured .plan-tag{color:var(--gold-light)}
+.plan.featured li::before{color:var(--gold-light)}
+.ribbon{
+  position:absolute;top:-13px;left:50%;transform:translateX(-50%);
+  background:var(--gold);color:#fff;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;
+  padding:5px 16px;border-radius:99px;white-space:nowrap;
+}
+.plan-tag{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:6px;font-weight:600}
+.plan h3{font-size:1.7rem;margin-bottom:16px}
+.plan ul{list-style:none;flex:1;margin-bottom:24px}
+.plan li{
+  font-size:.92rem;font-weight:300;padding:8px 0 8px 22px;position:relative;
+  border-bottom:1px solid rgba(182,137,58,.16);
+}
+.plan li:last-child{border-bottom:none}
+.plan li::before{content:"✦";position:absolute;left:0;color:var(--gold);font-size:.7rem;top:11px}
+.plan .btn{justify-content:center}
+.plan.featured .btn-line{border-color:var(--gold-light);color:var(--ivory)}
+
+/* ───── como funciona ───── */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:48px;counter-reset:step}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.step{counter-increment:step;border-top:1px solid var(--line);padding-top:22px;position:relative}
+.step::before{
+  content:counter(step,decimal-leading-zero);
+  font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--gold);
+  display:block;margin-bottom:8px;
+}
+.step h3{font-size:1.3rem;margin-bottom:6px}
+.step p{font-size:.93rem;font-weight:300}
+
+/* ───── voucher / presente ───── */
+#voucher{background:var(--ivory-2)}
+.voucher-wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+@media(max-width:820px){.voucher-wrap{grid-template-columns:1fr;gap:30px}}
+.voucher-art img{width:100%;height:auto;border-radius:16px;box-shadow:0 18px 50px rgba(58,42,93,.14);display:block}
+.voucher-text .sec-intro{margin-bottom:22px}
+.voucher-list{list-style:none;margin-bottom:28px}
+.voucher-list li{position:relative;padding:9px 0 9px 26px;font-weight:300;border-bottom:1px solid rgba(182,137,58,.16)}
+.voucher-list li:last-child{border-bottom:none}
+.voucher-list li::before{content:"✦";position:absolute;left:0;top:11px;color:var(--gold);font-size:.8rem}
+.cta-pair{display:flex;flex-direction:column;gap:10px;max-width:340px}
+.voucher-cta .btn{justify-content:center}
+
+/* ───── sobre a numeróloga ───── */
+#numerologa{background:linear-gradient(180deg,var(--ivory) 0%,var(--lavender-soft) 100%)}
+.bio-wrap{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:start}
+@media(max-width:760px){.bio-wrap{grid-template-columns:1fr;gap:24px}}
+.bio-aside .sec-title{margin-bottom:10px}
+.bio-photo{margin-bottom:22px}
+.bio-photo img{width:100%;max-width:280px;height:auto;border-radius:14px;box-shadow:0 16px 40px rgba(58,42,93,.18);display:block}
+@media(max-width:760px){.bio-photo{max-width:220px;margin-left:auto;margin-right:auto}.bio-photo img{max-width:220px}}
+.bio-loc{display:flex;align-items:center;gap:8px;color:var(--gold);font-size:.9rem;letter-spacing:.04em}
+.bio-text p{margin-bottom:16px;font-weight:300}
+.bio-text p:first-child{font-size:1.12rem;color:var(--purple)}
+.bio-text strong{color:var(--purple);font-weight:600}
+
+/* ───── footer ───── */
+footer{background:var(--purple-deep);color:var(--lavender);padding:54px 0 40px;text-align:center}
+footer .brand-name{color:var(--ivory);font-size:1.4rem}
+footer .values{display:flex;gap:10px;justify-content:center;align-items:center;margin:18px 0;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;flex-wrap:wrap}
+footer .values span.sep{color:var(--gold-light)}
+footer small{display:block;opacity:.55;font-size:.78rem;margin-top:14px;font-weight:300}
+.wa-float{
+  position:fixed;right:22px;bottom:22px;z-index:60;
+  width:56px;height:56px;border-radius:50%;
+  background:var(--purple);display:flex;align-items:center;justify-content:center;
+  box-shadow:0 10px 28px rgba(42,30,69,.4);transition:transform .2s ease;
+}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:27px;height:27px;fill:var(--ivory)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#topo" aria-label="Numerologia e Luz">
+      <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <path d="M20 4 L35 32 H5 Z" stroke="#B6893A" stroke-width="1.4"/>
+        <circle cx="20" cy="22" r="5.2" stroke="#3A2A5D" stroke-width="1.4"/>
+        <circle cx="20" cy="22" r="1.8" fill="#3A2A5D"/>
+      </svg>
+      <span class="brand-name">Numerologia <em>e Luz</em></span>
+    </a>
+    <nav class="nav-links" aria-label="Navegação">
+      <a href="#sobre" data-i18n="nav_about">A Numerologia</a>
+      <a href="#numerologa" data-i18n="nav_bio">Sobre Anahí</a>
+      <a href="#calculadora" data-i18n="nav_calc">Cálculo grátis</a>
+      <a href="#pacotes" data-i18n="nav_plans">Cartas</a>
+      <a href="#voucher" data-i18n="nav_voucher">Presente</a>
+      <a href="#como" data-i18n="nav_how">Como funciona</a>
+      <a href="/" data-i18n="nav_dash">Atalhos</a>
+    </nav>
+    <div class="lang-toggle" role="group" aria-label="Idioma / Idioma / Language">
+      <button id="btn-pt" class="active" onclick="setLang('pt')" aria-label="Português (Brasil)"><span class="flag" aria-hidden="true">🇧🇷</span>PT</button>
+      <button id="btn-es" onclick="setLang('es')" aria-label="Español (Argentina)"><span class="flag" aria-hidden="true">🇦🇷</span>ES</button>
+      <button id="btn-en" onclick="setLang('en')" aria-label="English"><span class="flag" aria-hidden="true">🇺🇸</span>EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="topo">
+
+<!-- HERO -->
+<div class="hero">
+  <span class="bg-num" style="top:30px;left:4%">7</span>
+  <span class="bg-num" style="bottom:-30px;right:5%">3</span>
+  <div class="ornament" aria-hidden="true">
+    <svg width="190" height="74" viewBox="0 0 190 74" fill="none">
+      <path d="M95 6 L122 56 H68 Z" stroke="#B6893A" stroke-width="1.2"/>
+      <ellipse cx="95" cy="38" rx="11" ry="7.5" stroke="#3A2A5D" stroke-width="1.2"/>
+      <circle cx="95" cy="38" r="3" fill="#3A2A5D"/>
+      <path d="M28 30 a11 11 0 1 0 8 19 a13.5 13.5 0 1 1 -8 -19Z" fill="#B6893A" opacity=".75"/>
+      <g stroke="#B6893A" stroke-width="1.1">
+        <path d="M160 26 v22 M149 37 h22 M152.5 29.5 l15 15 M167.5 29.5 l-15 15"/>
+      </g>
+      <circle cx="160" cy="37" r="3.4" fill="#FBF6EE" stroke="#B6893A" stroke-width="1.1"/>
+      <g fill="#B6893A"><circle cx="58" cy="14" r="1.4"/><circle cx="136" cy="10" r="1.7"/><circle cx="178" cy="60" r="1.4"/><circle cx="14" cy="58" r="1.7"/></g>
+    </svg>
+  </div>
+  <h1>Numerologia<br><span class="luz" data-i18n="hero_luz">e Luz</span></h1>
+  <div class="divider" aria-hidden="true">✦</div>
+  <p class="sub" data-i18n-html="hero_sub">Seu nome e sua data de nascimento guardam um mapa. A <strong>Numerologia Pitagórica</strong> traduz esses números em autoconhecimento, clareza e propósito.</p>
+  <div class="cta-row">
+    <a class="btn btn-gold" href="#calculadora" data-i18n="hero_cta1">Calcule grátis seus números</a>
+    <a class="btn btn-line" href="#pacotes" data-i18n="hero_cta2">Conheça as cartas</a>
+  </div>
+</div>
+
+<!-- O QUE É -->
+<section id="sobre">
+  <div class="wrap">
+    <span class="eyebrow" data-i18n="about_eyebrow">O que é</span>
+    <h2 class="sec-title" data-i18n="about_title">A linguagem dos números</h2>
+    <p class="sec-intro" data-i18n="about_intro">A Numerologia é um estudo milenar, sistematizado pelo filósofo grego Pitágoras, que parte de uma ideia simples: tudo no universo vibra — e cada vibração pode ser expressa por um número. Ao traduzir seu nome completo e sua data de nascimento em números, ela revela padrões da sua essência, dos seus talentos e dos ciclos que você atravessa.</p>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="glyph" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 34 34" fill="none"><path d="M17 4 L29 28 H5 Z" stroke="#B6893A" stroke-width="1.3"/><circle cx="17" cy="20" r="3.4" stroke="#B6893A" stroke-width="1.3"/></svg>
+        </div>
+        <h3 data-i18n="p1_title">Origem pitagórica</h3>
+        <p data-i18n="p1_text">No método de Pitágoras, cada letra do alfabeto corresponde a um número de 1 a 9. É a escola de numerologia mais difundida no Ocidente — a mesma que usamos em todas as nossas análises.</p>
+      </div>
+      <div class="pillar">
+        <div class="glyph" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 34 34" fill="none"><circle cx="17" cy="17" r="12" stroke="#B6893A" stroke-width="1.3"/><path d="M17 9 v8 l5 4" stroke="#B6893A" stroke-width="1.3" stroke-linecap="round"/></svg>
+        </div>
+        <h3 data-i18n="p2_title">Nome + data de nascimento</h3>
+        <p data-i18n="p2_text">Seu nome completo de registro revela como você se expressa no mundo. Sua data de nascimento revela seu caminho de destino e as lições que sua alma veio aprender.</p>
+      </div>
+      <div class="pillar">
+        <div class="glyph" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 34 34" fill="none"><path d="M17 5 c3 5 9 7 9 13 a9 9 0 1 1 -18 0 c0 -6 6 -8 9 -13Z" stroke="#B6893A" stroke-width="1.3"/></svg>
+        </div>
+        <h3 data-i18n="p3_title">Autoconhecimento prático</h3>
+        <p data-i18n="p3_text">Mais do que prever, a Numerologia orienta: ajuda a tomar decisões alinhadas com a sua essência — na carreira, nos relacionamentos e nos momentos de mudança.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALCULADORA -->
+<section id="calculadora">
+  <div class="wrap center">
+    <span class="eyebrow" data-i18n="calc_eyebrow">Grátis para você</span>
+    <h2 class="sec-title" data-i18n="calc_title">Descubra seus números agora</h2>
+    <p class="sec-intro" data-i18n="calc_intro">Um primeiro encontro com o seu mapa: calcule gratuitamente seu Número de Destino, seu Número de Expressão e suas Lições Kármicas.</p>
+
+    <div class="calc-card">
+      <div class="field">
+        <label for="nome" data-i18n="calc_name_label">Nome completo de registro</label>
+        <input type="text" id="nome" autocomplete="name" data-i18n-ph="calc_name_ph" placeholder="Ex.: Maria da Silva Santos">
+        <p class="hint" data-i18n="calc_name_hint">Use o nome que está na sua certidão de nascimento.</p>
+      </div>
+      <div class="field">
+        <label data-i18n="calc_date_label">Data de nascimento</label>
+        <div class="date-row">
+          <input type="text" id="dia" inputmode="numeric" maxlength="2" placeholder="DD" data-i18n-aria="aria_day" aria-label="Dia">
+          <span class="date-sep" aria-hidden="true">/</span>
+          <input type="text" id="mes" inputmode="numeric" maxlength="2" placeholder="MM" data-i18n-aria="aria_month" aria-label="Mês">
+          <span class="date-sep" aria-hidden="true">/</span>
+          <input type="text" id="ano" inputmode="numeric" maxlength="4" placeholder="AAAA" data-i18n-aria="aria_year" aria-label="Ano">
+        </div>
+        <p class="hint" data-i18n="calc_date_hint">Dia, mês e ano — ex.: 15 / 05 / 1985.</p>
+      </div>
+      <button class="btn btn-gold" onclick="calcular()" data-i18n="calc_btn">✦ Revelar meus números</button>
+
+      <div id="resultado" aria-live="polite">
+        <div class="num-circles">
+          <div class="num-circle">
+            <div class="ring"><span class="star" aria-hidden="true">✦</span><span class="n" id="num-destino">–</span></div>
+            <h4 data-i18n="r_destiny">Número de Destino</h4>
+            <p class="clave" id="clave-destino"></p>
+          </div>
+          <div class="num-circle">
+            <div class="ring"><span class="star" aria-hidden="true">✦</span><span class="n" id="num-expressao">–</span></div>
+            <h4 data-i18n="r_expression">Número de Expressão</h4>
+            <p class="clave" id="clave-expressao"></p>
+          </div>
+        </div>
+
+        <div class="dest-card">
+          <p class="mision"><span class="mis-label" data-i18n="r_mision">Missão</span> <span id="dest-mision"></span></p>
+          <div class="dd-grid">
+            <div class="dd-col gifts">
+              <h6 data-i18n="r_gifts">Dons</h6>
+              <ul id="dest-dones"></ul>
+            </div>
+            <div class="dd-col challenges">
+              <h6 data-i18n="r_challenges">Desafios</h6>
+              <ul id="dest-desafios"></ul>
+            </div>
+          </div>
+          <p class="leccion"><span class="lec-label" data-i18n="r_leccion">Lição kármica</span><span id="dest-leccion"></span></p>
+        </div>
+
+        <div class="interp">
+          <h5 data-i18n="r_expression_h">Sua Expressão</h5>
+          <p id="interp-expressao"></p>
+        </div>
+
+        <div class="karmic">
+          <h5 style="font-family:'Cormorant Garamond',serif;color:var(--purple);font-size:1.35rem" data-i18n="r_karmic_h">Lições Kármicas</h5>
+          <p id="karmic-text" style="font-weight:300;max-width:560px;margin:6px auto 0"></p>
+          <div class="chips" id="karmic-chips"></div>
+        </div>
+        <div class="result-cta">
+          <p data-i18n="r_cta_text">Isso é só a superfície. Sua Carta Numerológica completa interpreta todos os seus números, ciclos e potenciais — feita pessoalmente para você.</p>
+          <a class="btn btn-gold" id="wa-result" href="#" target="_blank" rel="noopener" data-i18n="r_cta_btn">Quero minha carta completa</a>
+        </div>
+      </div>
+      <p class="calc-note" data-i18n="calc_note">✦ Cálculo pelo método pitagórico. Seus dados não são armazenados — tudo acontece aqui, no seu navegador.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PACOTES -->
+<section id="pacotes">
+  <div class="wrap center">
+    <span class="eyebrow" data-i18n="plans_eyebrow">Cartas numerológicas</span>
+    <h2 class="sec-title" data-i18n="plans_title">Escolha a profundidade da sua jornada</h2>
+    <p class="sec-intro" data-i18n="plans_intro">Cada carta é elaborada pessoalmente, número por número, e entregue em PDF. Nada de relatórios automáticos.</p>
+
+    <div class="plans">
+      <!-- ESSENCIAL -->
+      <div class="plan">
+        <p class="plan-tag" data-i18n="pl1_tag">Primeiro passo</p>
+        <h3 data-i18n="pl1_name">Carta Essencial</h3>
+        <ul>
+          <li data-i18n="pl1_i1">Número de Destino</li>
+          <li data-i18n="pl1_i2">Número da Alma</li>
+          <li data-i18n="pl1_i3">Número da Personalidade</li>
+          <li data-i18n="pl1_i4">Número de Expressão</li>
+          <li data-i18n="pl1_i5">Missão de Vida</li>
+          <li data-i18n="pl1_i6">Talentos e potenciais naturais</li>
+          <li data-i18n="pl1_i7">Desafios e aprendizados</li>
+          <li data-i18n="pl1_i8">Ciclo pessoal atual</li>
+          <li data-i18n="pl1_i9">Interpretação detalhada em PDF</li>
+        </ul>
+        <a class="btn btn-line wa-plan" data-plan="Essencial" href="#" target="_blank" rel="noopener" data-i18n="pl_cta">Solicitar pelo WhatsApp</a>
+      </div>
+
+      <!-- COMPLETA -->
+      <div class="plan featured">
+        <span class="ribbon" data-i18n="pl2_ribbon">Mais escolhida</span>
+        <p class="plan-tag" data-i18n="pl2_tag">Essência e ciclos de vida</p>
+        <h3 data-i18n="pl2_name">Carta Completa</h3>
+        <ul>
+          <li data-i18n="pl2_i1">Tudo da Carta Essencial</li>
+          <li data-i18n="pl2_i2">Dons e talentos ocultos</li>
+          <li data-i18n="pl2_i3">Lições e dívidas kármicas</li>
+          <li data-i18n="pl2_i4">Desafios de vida</li>
+          <li data-i18n="pl2_i5">Pináculos e ciclos evolutivos</li>
+          <li data-i18n="pl2_i6">Ano pessoal atual</li>
+          <li data-i18n="pl2_i7">Profissão e prosperidade</li>
+          <li data-i18n="pl2_i8">Relacionamentos e compatibilidades</li>
+          <li data-i18n="pl2_i9">Relatório completo em PDF</li>
+        </ul>
+        <a class="btn btn-line wa-plan" data-plan="Completa" href="#" target="_blank" rel="noopener" data-i18n="pl_cta">Solicitar pelo WhatsApp</a>
+      </div>
+
+      <!-- PREMIUM -->
+      <div class="plan">
+        <p class="plan-tag" data-i18n="pl3_tag">Experiência completa</p>
+        <h3 data-i18n="pl3_name">Premium + Sessão</h3>
+        <ul>
+          <li data-i18n="pl3_i1">Tudo da Carta Completa</li>
+          <li data-i18n="pl3_i2">Análise profissional e financeira</li>
+          <li data-i18n="pl3_i3">Ciclos e previsões personalizadas</li>
+          <li data-i18n="pl3_i4">Guia de desenvolvimento pessoal</li>
+          <li data-i18n="pl3_i5">Sessão online ao vivo (áudio ou vídeo)</li>
+          <li data-i18n="pl3_i6">Respostas às suas principais dúvidas</li>
+          <li data-i18n="pl3_i7">Clareza para decisões e próximos passos</li>
+          <li data-i18n="pl3_i8">Relatório exclusivo em PDF</li>
+        </ul>
+        <a class="btn btn-line wa-plan" data-plan="Premium + Sessão" href="#" target="_blank" rel="noopener" data-i18n="pl_cta">Solicitar pelo WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VOUCHER / PRESENTE -->
+<section id="voucher">
+  <div class="wrap voucher-wrap">
+    <div class="voucher-art">
+      <img src="/assets/voucher.jpg" alt="Voucher Numerologia e Luz — Vale uma Numerologia" loading="lazy">
+    </div>
+    <div class="voucher-text">
+      <span class="eyebrow" data-i18n="vch_eyebrow">Presente</span>
+      <h2 class="sec-title" data-i18n="vch_title">Dê uma jornada de autoconhecimento</h2>
+      <p class="sec-intro" data-i18n="vch_intro">O presente para quem você ama se conhecer. Um voucher para uma análise numerológica completa — quem recebe escolhe a carta e descobre sua essência, seus talentos e seu caminho.</p>
+      <ul class="voucher-list">
+        <li data-i18n="vch_i1">Válido para qualquer uma das cartas</li>
+        <li data-i18n="vch_i2">Enviado em arte digital, pronto para presentear</li>
+        <li data-i18n="vch_i3">Ideal para aniversários, Dia das Mães e datas especiais</li>
+      </ul>
+      <div class="cta-pair voucher-cta">
+        <a class="btn btn-gold wa-voucher" href="#" target="_blank" rel="noopener" data-i18n="vch_cta">Comprar aqui</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como">
+  <div class="wrap">
+    <span class="eyebrow" data-i18n="how_eyebrow">Como funciona</span>
+    <h2 class="sec-title" data-i18n="how_title">Da mensagem à sua carta</h2>
+    <div class="steps">
+      <div class="step">
+        <h3 data-i18n="s1_title">Você entra em contato</h3>
+        <p data-i18n="s1_text">Pelo WhatsApp, você escolhe sua carta e envia seu nome completo de registro e sua data de nascimento.</p>
+      </div>
+      <div class="step">
+        <h3 data-i18n="s2_title">A análise é feita à mão</h3>
+        <p data-i18n="s2_text">Cada número do seu mapa é calculado e interpretado pessoalmente, com o cuidado que um mapa único merece.</p>
+      </div>
+      <div class="step">
+        <h3 data-i18n="s3_title">Você recebe e conversa</h3>
+        <p data-i18n="s3_text">Sua carta chega em PDF para consultar sempre que quiser. No plano Premium, uma sessão ao vivo aprofunda cada detalhe.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE A NUMERÓLOGA -->
+<section id="numerologa">
+  <div class="wrap bio-wrap">
+    <div class="bio-aside">
+      <div class="bio-photo">
+        <img src="/assets/anahi.jpg" alt="Anahí Picerno, numeróloga" loading="lazy">
+      </div>
+      <span class="eyebrow" data-i18n="bio_eyebrow">Sobre</span>
+      <h2 class="sec-title" data-i18n="bio_title">Anahí Picerno</h2>
+      <p class="bio-loc">
+        <span aria-hidden="true">✦</span>
+        <span data-i18n="bio_loc">Numeróloga</span>
+      </p>
+    </div>
+    <div class="bio-text" id="bio-text"></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="brand-name">Numerologia <em style="color:var(--gold-light);font-style:italic">e Luz</em></span>
+    <div class="values">
+      <span data-i18n="f_v1">Autoconhecimento</span><span class="sep">✦</span>
+      <span data-i18n="f_v2">Clareza</span><span class="sep">✦</span>
+      <span data-i18n="f_v3">Propósito</span>
+    </div>
+    <small data-i18n="f_note">© 2026 Numerologia e Luz · A Numerologia é uma ferramenta de autoconhecimento e não substitui orientação médica, psicológica, jurídica ou financeira.</small>
+  </div>
+</footer>
+
+<a class="wa-float" id="wa-float" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.66 15L2 22l5.16-1.32A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.42-4.4-1.16l-.32-.18-3.06.78.8-2.98-.2-.32A8.18 8.18 0 1 1 12 20.2Zm4.52-6.13c-.25-.12-1.47-.72-1.7-.8-.22-.09-.39-.12-.55.12-.16.25-.63.8-.77.97-.14.16-.28.18-.53.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.34-.76-1.83-.2-.48-.4-.42-.55-.43h-.47c-.16 0-.43.06-.66.31-.22.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.55.12.16 1.74 2.65 4.2 3.72.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"/></svg>
+</a>
+
+<script>
+const WHATSAPP = "5571984911898";
+const EMAIL = "anipicerno@gmail.com";
+
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+const initialHash = window.location.hash;
+const initialTarget = initialHash ? document.getElementById(initialHash.slice(1)) : null;
+if (initialHash && !initialTarget) {
+  history.replaceState(null, '', window.location.pathname + window.location.search);
+}
+window.addEventListener('load', () => {
+  if (initialTarget) initialTarget.scrollIntoView();
+  else window.scrollTo(0, 0);
+});
+
+/* ───────────────── i18n ───────────────── */
+const I18N = {
+pt:{
+ nav_about:"A Numerologia", nav_bio:"Sobre Anahí", nav_calc:"Cálculo grátis", nav_plans:"Cartas", nav_voucher:"Presente", nav_how:"Como funciona", nav_dash:"Atalhos",
+ hero_luz:"e Luz",
+ hero_sub:"Seu nome e sua data de nascimento guardam um mapa. A <strong>Numerologia Pitagórica</strong> traduz esses números em autoconhecimento, clareza e propósito.",
+ hero_cta1:"Calcule grátis seus números", hero_cta2:"Conheça as cartas",
+ about_eyebrow:"O que é", about_title:"A linguagem dos números",
+ about_intro:"A Numerologia é um estudo milenar, sistematizado pelo filósofo grego Pitágoras, que parte de uma ideia simples: tudo no universo vibra — e cada vibração pode ser expressa por um número. Ao traduzir seu nome completo e sua data de nascimento em números, ela revela padrões da sua essência, dos seus talentos e dos ciclos que você atravessa.",
+ p1_title:"Origem pitagórica", p1_text:"No método de Pitágoras, cada letra do alfabeto corresponde a um número de 1 a 9. É a escola de numerologia mais difundida no Ocidente — a mesma que usamos em todas as nossas análises.",
+ p2_title:"Nome + data de nascimento", p2_text:"Seu nome completo de registro revela como você se expressa no mundo. Sua data de nascimento revela seu caminho de destino e as lições que sua alma veio aprender.",
+ p3_title:"Autoconhecimento prático", p3_text:"Mais do que prever, a Numerologia orienta: ajuda a tomar decisões alinhadas com a sua essência — na carreira, nos relacionamentos e nos momentos de mudança.",
+ calc_eyebrow:"Grátis para você", calc_title:"Descubra seus números agora",
+ calc_intro:"Um primeiro encontro com o seu mapa: calcule gratuitamente seu Número de Destino, seu Número de Expressão e suas Lições Kármicas.",
+ calc_name_label:"Nome completo de registro", calc_name_ph:"Ex.: Maria da Silva Santos",
+ calc_name_hint:"Use o nome que está na sua certidão de nascimento.",
+ calc_date_label:"Data de nascimento", calc_btn:"✦ Revelar meus números",
+ calc_date_hint:"Dia, mês e ano — ex.: 15 / 05 / 1985.",
+ aria_day:"Dia", aria_month:"Mês", aria_year:"Ano",
+ bio_eyebrow:"Sobre", bio_title:"Anahí Picerno", bio_loc:"Numeróloga",
+ bio:["Meu caminho para a Numerologia não aconteceu por acaso; foi uma resposta a algo que sempre existiu dentro de mim.",
+ "Há quatro anos iniciei minha formação com uma numeróloga na Argentina. Naquela época eu buscava ferramentas para compreender melhor meu propósito de vida, mas logo percebi que a Numerologia era muito mais do que o estudo dos números: era uma linguagem que fazia sentido para mim de forma natural, uma maneira de compreender a energia e os ciclos das pessoas.",
+ "Durante minha formação, descobri que possuía uma sensibilidade especial para essa área. O que para muitos é uma técnica, para mim tornou-se uma vocação e uma missão de vida. A cada mapa numerológico realizado, sentia a confirmação de que esse conhecimento havia chegado até mim por um motivo maior.",
+ "Com o passar do tempo, a própria Numerologia começou a me mostrar novos caminhos. Por meio dos estudos e das sincronicidades, compreendi que esse conhecimento fazia parte da minha trajetória. Hoje, dedico-me a ajudar pessoas a conhecerem melhor a si mesmas, descobrirem seus talentos e compreenderem os ciclos que estão vivendo.",
+ "A Numerologia transformou a minha vida, e meu propósito é compartilhar essa ferramenta para que outras pessoas também encontrem clareza, direção e confiança em seus próprios caminhos."],
+ r_destiny:"Número de Destino", r_expression:"Número de Expressão",
+ r_destiny_h:"Seu Destino", r_expression_h:"Sua Expressão", r_karmic_h:"Lições Kármicas",
+ r_mision:"Missão", r_gifts:"Dons", r_challenges:"Desafios", r_leccion:"Lição kármica",
+ r_cta_text:"Isso é só a superfície. Sua Carta Numerológica completa interpreta todos os seus números, ciclos e potenciais — feita pessoalmente para você.",
+ r_cta_btn:"Quero minha carta completa",
+ calc_note:"✦ Cálculo pelo método pitagórico. Seus dados não são armazenados — tudo acontece aqui, no seu navegador.",
+ plans_eyebrow:"Cartas numerológicas", plans_title:"Escolha a profundidade da sua jornada",
+ plans_intro:"Cada carta é elaborada pessoalmente, número por número, e entregue em PDF. Nada de relatórios automáticos.",
+ pl_cta:"Solicitar pelo WhatsApp",
+ pl1_tag:"Primeiro passo", pl1_name:"Carta Essencial",
+ pl1_i1:"Número de Destino", pl1_i2:"Número da Alma", pl1_i3:"Número da Personalidade",
+ pl1_i4:"Número de Expressão", pl1_i5:"Missão de Vida", pl1_i6:"Talentos e potenciais naturais",
+ pl1_i7:"Desafios e aprendizados", pl1_i8:"Ciclo pessoal atual", pl1_i9:"Interpretação detalhada em PDF",
+ pl2_ribbon:"Mais escolhida", pl2_tag:"Essência e ciclos de vida", pl2_name:"Carta Completa",
+ pl2_i1:"Tudo da Carta Essencial", pl2_i2:"Dons e talentos ocultos", pl2_i3:"Lições e dívidas kármicas",
+ pl2_i4:"Desafios de vida", pl2_i5:"Pináculos e ciclos evolutivos", pl2_i6:"Ano pessoal atual",
+ pl2_i7:"Profissão e prosperidade", pl2_i8:"Relacionamentos e compatibilidades", pl2_i9:"Relatório completo em PDF",
+ pl3_tag:"Experiência completa", pl3_name:"Premium + Sessão",
+ pl3_i1:"Tudo da Carta Completa", pl3_i2:"Análise profissional e financeira", pl3_i3:"Ciclos e previsões personalizadas",
+ pl3_i4:"Guia de desenvolvimento pessoal", pl3_i5:"Sessão online ao vivo (áudio ou vídeo)",
+ pl3_i6:"Respostas às suas principais dúvidas", pl3_i7:"Clareza para decisões e próximos passos", pl3_i8:"Relatório exclusivo em PDF",
+ how_eyebrow:"Como funciona", how_title:"Da mensagem à sua carta",
+ vch_eyebrow:"Presente", vch_title:"Dê uma jornada de autoconhecimento",
+ vch_intro:"O presente para quem você ama se conhecer. Um voucher para uma análise numerológica — quem recebe escolhe a carta e descobre sua essência, seus talentos e seu caminho.",
+ vch_i1:"Válido para qualquer uma das cartas",
+ vch_i2:"Enviado em arte digital, pronto para presentear",
+ vch_i3:"Ideal para aniversários, Dia das Mães e datas especiais",
+ vch_cta:"Comprar aqui", vch_cta_email:"Presentear por e-mail",
+ vch_subj:"Quero presentear um Voucher — Numerologia e Luz",
+ wa_voucher:"Olá! Quero presentear alguém com um Voucher de Numerologia. Pode me ajudar a escolher a carta? ✨",
+ s1_title:"Você entra em contato", s1_text:"Pelo WhatsApp, você escolhe sua carta e envia seu nome completo de registro e sua data de nascimento.",
+ s2_title:"A análise é feita à mão", s2_text:"Cada número do seu mapa é calculado e interpretado pessoalmente, com o cuidado que um mapa único merece.",
+ s3_title:"Você recebe e conversa", s3_text:"Sua carta chega em PDF para consultar sempre que quiser. No plano Premium, uma sessão ao vivo aprofunda cada detalhe.",
+ f_v1:"Autoconhecimento", f_v2:"Clareza", f_v3:"Propósito",
+ f_note:"© 2026 Numerologia e Luz · A Numerologia é uma ferramenta de autoconhecimento e não substitui orientação médica, psicológica, jurídica ou financeira.",
+ err_name:"Digite seu nome completo (apenas letras).", err_date:"Selecione sua data de nascimento.",
+ karmic_none:"Seu nome contém todas as vibrações de 1 a 9 — não há lições kármicas pendentes pelo nome. Um sinal de equilíbrio raro.",
+ karmic_some:"Os números ausentes no seu nome apontam energias que sua alma veio desenvolver nesta vida:",
+ wa_general:"Olá! Visitei o site Numerologia e Luz e quero saber mais sobre as cartas numerológicas. ✨",
+ wa_plan:"Olá! Quero solicitar a Carta {plan}. Meu nome completo é ____ e nasci em __/__/____. ✨",
+ wa_result:"Olá! Calculei meus números no site (Destino {d}, Expressão {e}) e quero minha Carta Numerológica completa. ✨",
+ email_plan_label:"Solicitar por e-mail", email_result_label:"Pedir por e-mail",
+ email_subj_plan:"Carta {plan} — Numerologia e Luz",
+ email_subj_result:"Minha Carta Numerológica — Numerologia e Luz",
+},
+es:{
+ nav_about:"La Numerología", nav_bio:"Sobre Anahí", nav_calc:"Cálculo gratis", nav_plans:"Cartas", nav_voucher:"Regalo", nav_how:"Cómo funciona", nav_dash:"Accesos",
+ hero_luz:"y Luz",
+ hero_sub:"Tu nombre y tu fecha de nacimiento guardan un mapa. La <strong>Numerología Pitagórica</strong> traduce esos números en autoconocimiento, claridad y propósito.",
+ hero_cta1:"Calculá gratis tus números", hero_cta2:"Conocé las cartas",
+ about_eyebrow:"Qué es", about_title:"El lenguaje de los números",
+ about_intro:"La Numerología es un estudio milenario, sistematizado por el filósofo griego Pitágoras, que parte de una idea simple: todo en el universo vibra — y cada vibración puede expresarse con un número. Al traducir tu nombre completo y tu fecha de nacimiento en números, revela patrones de tu esencia, tus talentos y los ciclos que atravesás.",
+ p1_title:"Origen pitagórico", p1_text:"En el método de Pitágoras, cada letra del alfabeto corresponde a un número del 1 al 9. Es la escuela de numerología más difundida en Occidente — la misma que usamos en todos nuestros análisis.",
+ p2_title:"Nombre + fecha de nacimiento", p2_text:"Tu nombre completo de registro revela cómo te expresás en el mundo. Tu fecha de nacimiento revela tu camino de destino y las lecciones que tu alma vino a aprender.",
+ p3_title:"Autoconocimiento práctico", p3_text:"Más que predecir, la Numerología orienta: ayuda a tomar decisiones alineadas con tu esencia — en la carrera, los vínculos y los momentos de cambio.",
+ calc_eyebrow:"Gratis para vos", calc_title:"Descubrí tus números ahora",
+ calc_intro:"Un primer encuentro con tu mapa: calculá gratis tu Número de Destino, tu Número de Expresión y tus Lecciones Kármicas.",
+ calc_name_label:"Nombre completo de registro", calc_name_ph:"Ej.: María Fernández García",
+ calc_name_hint:"Usá el nombre que figura en tu partida de nacimiento.",
+ calc_date_label:"Fecha de nacimiento", calc_btn:"✦ Revelar mis números",
+ calc_date_hint:"Día, mes y año — ej.: 15 / 05 / 1985.",
+ aria_day:"Día", aria_month:"Mes", aria_year:"Año",
+ bio_eyebrow:"Sobre", bio_title:"Anahí Picerno", bio_loc:"Numeróloga",
+ bio:["Mi camino hacia la numerología no fue una casualidad, sino una respuesta a algo que siempre estuvo dentro de mí.",
+ "Hace cuatro años comencé mi formación con una numeróloga en Argentina. Aunque en ese momento estaba buscando herramientas para comprender mejor mi propósito de vida, muy pronto descubrí que la numerología era mucho más que un estudio de números: era un lenguaje que me resultaba familiar, una forma natural de interpretar la energía y los ciclos de las personas.",
+ "Durante mi aprendizaje entendí que tenía una sensibilidad especial para esta disciplina. Lo que para otros era una técnica, para mí se convirtió en una vocación y en una misión de servicio. Cada carta numerológica que realizaba confirmaba que este conocimiento había llegado a mi vida por una razón.",
+ "Con el tiempo, la propia numerología comenzó a mostrarme nuevos caminos. A través de mis estudios y de las sincronías, comprendí que este conocimiento formaba parte de mi camino. Hoy me dedico a acompañar a personas que buscan conocerse mejor, descubrir sus talentos y comprender los ciclos que atraviesan.",
+ "La numerología transformó mi vida, y mi propósito es compartir esta herramienta para que otras personas también puedan encontrar claridad, dirección y confianza en su propio camino."],
+ r_destiny:"Número de Destino", r_expression:"Número de Expresión",
+ r_destiny_h:"Tu Destino", r_expression_h:"Tu Expresión", r_karmic_h:"Lecciones Kármicas",
+ r_mision:"Misión", r_gifts:"Dones", r_challenges:"Desafíos", r_leccion:"Lección kármica",
+ r_cta_text:"Esto es solo la superficie. Tu Carta Numerológica completa interpreta todos tus números, ciclos y potenciales — hecha personalmente para vos.",
+ r_cta_btn:"Quiero mi carta completa",
+ calc_note:"✦ Cálculo por el método pitagórico. Tus datos no se almacenan — todo sucede acá, en tu navegador.",
+ plans_eyebrow:"Cartas numerológicas", plans_title:"Elegí la profundidad de tu camino",
+ plans_intro:"Cada carta se elabora personalmente, número por número, y se entrega en PDF. Nada de informes automáticos.",
+ pl_cta:"Solicitar por WhatsApp",
+ pl1_tag:"Primer paso", pl1_name:"Carta Esencial",
+ pl1_i1:"Número de Destino", pl1_i2:"Número del Alma", pl1_i3:"Número de Personalidad",
+ pl1_i4:"Número de Expresión", pl1_i5:"Misión de Vida", pl1_i6:"Talentos y potenciales naturales",
+ pl1_i7:"Desafíos y aprendizajes", pl1_i8:"Ciclo personal actual", pl1_i9:"Interpretación detallada en PDF",
+ pl2_ribbon:"La más elegida", pl2_tag:"Esencia y ciclos de vida", pl2_name:"Carta Completa",
+ pl2_i1:"Todo de la Carta Esencial", pl2_i2:"Dones y talentos ocultos", pl2_i3:"Lecciones y deudas kármicas",
+ pl2_i4:"Desafíos de vida", pl2_i5:"Pináculos y ciclos evolutivos", pl2_i6:"Año personal actual",
+ pl2_i7:"Profesión y prosperidad", pl2_i8:"Relaciones y compatibilidades", pl2_i9:"Informe completo en PDF",
+ pl3_tag:"Experiencia completa", pl3_name:"Premium + Sesión",
+ pl3_i1:"Todo de la Carta Completa", pl3_i2:"Análisis profesional y financiero", pl3_i3:"Ciclos y previsiones personalizadas",
+ pl3_i4:"Guía de desarrollo personal", pl3_i5:"Sesión online en vivo (audio o video)",
+ pl3_i6:"Respuestas a tus principales dudas", pl3_i7:"Claridad para decisiones y próximos pasos", pl3_i8:"Informe exclusivo en PDF",
+ how_eyebrow:"Cómo funciona", how_title:"Del mensaje a tu carta",
+ vch_eyebrow:"Regalo", vch_title:"Regalá un viaje de autoconocimiento",
+ vch_intro:"El regalo para quien querés que se conozca. Un voucher para un análisis numerológico — quien lo recibe elige la carta y descubre su esencia, sus talentos y su camino.",
+ vch_i1:"Válido para cualquiera de las cartas",
+ vch_i2:"Enviado en arte digital, listo para regalar",
+ vch_i3:"Ideal para cumpleaños, Día de la Madre y fechas especiales",
+ vch_cta:"Comprar aquí", vch_cta_email:"Regalar por mail",
+ vch_subj:"Quiero regalar un Voucher — Numerología y Luz",
+ wa_voucher:"¡Hola! Quiero regalarle a alguien un Voucher de Numerología. ¿Me ayudás a elegir la carta? ✨",
+ s1_title:"Te ponés en contacto", s1_text:"Por WhatsApp, elegís tu carta y enviás tu nombre completo de registro y tu fecha de nacimiento.",
+ s2_title:"El análisis se hace a mano", s2_text:"Cada número de tu mapa se calcula e interpreta personalmente, con el cuidado que un mapa único merece.",
+ s3_title:"Recibís y conversamos", s3_text:"Tu carta llega en PDF para consultarla cuando quieras. En el plan Premium, una sesión en vivo profundiza cada detalle.",
+ f_v1:"Autoconocimiento", f_v2:"Claridad", f_v3:"Propósito",
+ f_note:"© 2026 Numerología y Luz · La Numerología es una herramienta de autoconocimiento y no sustituye orientación médica, psicológica, jurídica ni financiera.",
+ err_name:"Escribí tu nombre completo (solo letras).", err_date:"Seleccioná tu fecha de nacimiento.",
+ karmic_none:"Tu nombre contiene todas las vibraciones del 1 al 9 — no hay lecciones kármicas pendientes por el nombre. Una señal de equilibrio poco común.",
+ karmic_some:"Los números ausentes en tu nombre señalan energías que tu alma vino a desarrollar en esta vida:",
+ wa_general:"¡Hola! Visité el sitio Numerología y Luz y quiero saber más sobre las cartas numerológicas. ✨",
+ wa_plan:"¡Hola! Quiero solicitar la Carta {plan}. Mi nombre completo es ____ y nací el __/__/____. ✨",
+ wa_result:"¡Hola! Calculé mis números en el sitio (Destino {d}, Expresión {e}) y quiero mi Carta Numerológica completa. ✨",
+ email_plan_label:"Solicitar por mail", email_result_label:"Pedir por mail",
+ email_subj_plan:"Carta {plan} — Numerología y Luz",
+ email_subj_result:"Mi Carta Numerológica — Numerología y Luz",
+ plan_names:{"Essencial":"Esencial","Completa":"Completa","Premium + Sessão":"Premium + Sesión"}
+},
+en:{
+ nav_about:"Numerology", nav_bio:"About Anahí", nav_calc:"Free reading", nav_plans:"Charts", nav_voucher:"Gift", nav_how:"How it works", nav_dash:"Quick links",
+ hero_luz:"& Light",
+ hero_sub:"Your name and date of birth hold a map. <strong>Pythagorean Numerology</strong> translates these numbers into self-knowledge, clarity and purpose.",
+ hero_cta1:"Calculate your numbers free", hero_cta2:"Explore the charts",
+ about_eyebrow:"What it is", about_title:"The language of numbers",
+ about_intro:"Numerology is an ancient study, systematized by the Greek philosopher Pythagoras, built on a simple idea: everything in the universe vibrates — and each vibration can be expressed as a number. By translating your full name and date of birth into numbers, it reveals patterns of your essence, your talents and the cycles you move through.",
+ p1_title:"Pythagorean origin", p1_text:"In the method of Pythagoras, each letter of the alphabet corresponds to a number from 1 to 9. It is the most widespread school of numerology in the West — the same one we use in all of our readings.",
+ p2_title:"Name + date of birth", p2_text:"Your full birth name reveals how you express yourself in the world. Your date of birth reveals your path of destiny and the lessons your soul came to learn.",
+ p3_title:"Practical self-knowledge", p3_text:"More than predicting, Numerology guides: it helps you make decisions aligned with your essence — in your career, your relationships and your moments of change.",
+ calc_eyebrow:"Free for you", calc_title:"Discover your numbers now",
+ calc_intro:"A first encounter with your map: calculate your Destiny Number, your Expression Number and your Karmic Lessons for free.",
+ calc_name_label:"Full birth name", calc_name_ph:"E.g.: Mary Anne Johnson",
+ calc_name_hint:"Use the name that appears on your birth certificate.",
+ calc_date_label:"Date of birth", calc_btn:"✦ Reveal my numbers",
+ calc_date_hint:"Day, month and year — e.g.: 15 / 05 / 1985.",
+ aria_day:"Day", aria_month:"Month", aria_year:"Year",
+ bio_eyebrow:"About", bio_title:"Anahí Picerno", bio_loc:"Numerologist",
+ bio:["My path to Numerology did not happen by chance; it was a response to something that had always lived within me.",
+ "Four years ago I began my training with a numerologist in Argentina. At the time I was looking for tools to better understand my life purpose, but I soon realized that Numerology was much more than the study of numbers: it was a language that made sense to me naturally, a way of understanding the energy and the cycles of people.",
+ "During my training, I discovered that I had a special sensitivity for this field. What for many is a technique became, for me, a vocation and a life mission. With each numerology chart I created, I felt the confirmation that this knowledge had come to me for a greater reason.",
+ "Over time, Numerology itself began to show me new paths. Through my studies and the synchronicities I experienced, I understood that this knowledge was part of my journey. Today, I dedicate myself to helping people know themselves better, discover their talents and understand the cycles they are moving through.",
+ "Numerology transformed my life, and my purpose is to share this tool so that other people can also find clarity, direction and confidence on their own paths."],
+ r_destiny:"Destiny Number", r_expression:"Expression Number",
+ r_destiny_h:"Your Destiny", r_expression_h:"Your Expression", r_karmic_h:"Karmic Lessons",
+ r_mision:"Mission", r_gifts:"Gifts", r_challenges:"Challenges", r_leccion:"Karmic lesson",
+ r_cta_text:"This is only the surface. Your complete Numerology Chart interprets all of your numbers, cycles and potentials — created personally for you.",
+ r_cta_btn:"I want my complete chart",
+ calc_note:"✦ Calculated with the Pythagorean method. Your data is not stored — everything happens right here, in your browser.",
+ plans_eyebrow:"Numerology charts", plans_title:"Choose the depth of your journey",
+ plans_intro:"Each chart is created personally, number by number, and delivered as a PDF. No automated reports.",
+ pl_cta:"Request via WhatsApp",
+ pl1_tag:"First step", pl1_name:"Essential Chart",
+ pl1_i1:"Destiny Number", pl1_i2:"Soul Number", pl1_i3:"Personality Number",
+ pl1_i4:"Expression Number", pl1_i5:"Life Mission", pl1_i6:"Natural talents and potential",
+ pl1_i7:"Challenges and lessons", pl1_i8:"Current personal cycle", pl1_i9:"Detailed interpretation as PDF",
+ pl2_ribbon:"Most chosen", pl2_tag:"Essence and life cycles", pl2_name:"Complete Chart",
+ pl2_i1:"Everything in the Essential Chart", pl2_i2:"Hidden gifts and talents", pl2_i3:"Karmic lessons and debts",
+ pl2_i4:"Life challenges", pl2_i5:"Pinnacles and evolutionary cycles", pl2_i6:"Current personal year",
+ pl2_i7:"Career and prosperity", pl2_i8:"Relationships and compatibility", pl2_i9:"Complete report as PDF",
+ pl3_tag:"Complete experience", pl3_name:"Premium + Session",
+ pl3_i1:"Everything in the Complete Chart", pl3_i2:"Professional and financial analysis", pl3_i3:"Personalized cycles and forecasts",
+ pl3_i4:"Personal development guide", pl3_i5:"Live online session (audio or video)",
+ pl3_i6:"Answers to your main questions", pl3_i7:"Clarity for decisions and next steps", pl3_i8:"Exclusive report as PDF",
+ how_eyebrow:"How it works", how_title:"From your message to your chart",
+ vch_eyebrow:"Gift", vch_title:"Give a journey of self-knowledge",
+ vch_intro:"The gift for someone you love to discover themselves. A voucher for a numerology reading — the recipient chooses the chart and discovers their essence, their talents and their path.",
+ vch_i1:"Valid for any of the charts",
+ vch_i2:"Sent as digital art, ready to gift",
+ vch_i3:"Perfect for birthdays, Mother's Day and special dates",
+ vch_cta:"Buy here", vch_cta_email:"Gift by email",
+ vch_subj:"I want to give a Voucher — Numerologia e Luz",
+ wa_voucher:"Hi! I'd like to give someone a Numerology Voucher as a gift. Could you help me choose the chart? ✨",
+ s1_title:"You get in touch", s1_text:"Through WhatsApp, you choose your chart and send your full birth name and your date of birth.",
+ s2_title:"The reading is done by hand", s2_text:"Each number of your map is calculated and interpreted personally, with the care that a unique map deserves.",
+ s3_title:"You receive it and we talk", s3_text:"Your chart arrives as a PDF to revisit whenever you wish. In the Premium plan, a live session explores every detail.",
+ f_v1:"Self-knowledge", f_v2:"Clarity", f_v3:"Purpose",
+ f_note:"© 2026 Numerologia e Luz · Numerology is a tool for self-knowledge and does not replace medical, psychological, legal or financial guidance.",
+ err_name:"Enter your full name (letters only).", err_date:"Enter your date of birth.",
+ karmic_none:"Your name contains all the vibrations from 1 to 9 — there are no karmic lessons pending through your name. A sign of rare balance.",
+ karmic_some:"The numbers missing from your name point to energies your soul came to develop in this life:",
+ wa_general:"Hi! I visited the Numerologia e Luz website and I'd like to know more about the numerology charts. ✨",
+ wa_plan:"Hi! I'd like to request the {plan} Chart. My full name is ____ and I was born on __/__/____. ✨",
+ wa_result:"Hi! I calculated my numbers on the website (Destiny {d}, Expression {e}) and I'd like my complete Numerology Chart. ✨",
+ email_plan_label:"Request by email", email_result_label:"Request by email",
+ email_subj_plan:"{plan} Chart — Numerologia e Luz",
+ email_subj_result:"My Numerology Chart — Numerologia e Luz",
+ plan_names:{"Essencial":"Essential","Completa":"Complete","Premium + Sessão":"Premium + Session"}
+}
+};
+
+/* ════════════════════════════════════════════════════════════
+   INTERPRETAÇÕES DO KARMA DESTINO (conteúdo grátis)
+═════════════════════════════════════════════════════════════ */
+const DEST = {
+pt:{
+ 1:{m:"aprender liderança e independência.",d:["Iniciativa","Criatividade","Capacidade de empreender"],x:["Ego","Impaciência","Individualismo excessivo"],l:"Aprender a liderar sem impor.",c:"Liderança"},
+ 2:{m:"desenvolver cooperação e diplomacia.",d:["Sensibilidade","Empatia","Capacidade de mediar"],x:["Dependência emocional","Insegurança","Medo do conflito"],l:"Confiar em si mesmo e manter o equilíbrio emocional.",c:"Cooperação"},
+ 3:{m:"expressar-se e comunicar.",d:["Criatividade","Alegria","Talento artístico"],x:["Dispersão","Superficialidade","Excesso de otimismo"],l:"Comunicar com autenticidade e responsabilidade.",c:"Expressão"},
+ 4:{m:"construir bases sólidas.",d:["Organização","Disciplina","Perseverança"],x:["Rigidez","Excesso de controle","Medo da mudança"],l:"Aprender a combinar estrutura com flexibilidade.",c:"Construção"},
+ 5:{m:"experimentar liberdade e transformação.",d:["Adaptabilidade","Carisma","Espírito aventureiro"],x:["Inconstância","Impulsividade","Excessos"],l:"Usar a liberdade com responsabilidade.",c:"Liberdade"},
+ 6:{m:"servir e cuidar.",d:["Amor","Responsabilidade","Senso de família"],x:["Perfeccionismo","Sacrifício excessivo","Controle emocional"],l:"Aprender a cuidar sem superproteger.",c:"Serviço"},
+ 7:{m:"buscar conhecimento e sabedoria.",d:["Intuição","Espiritualidade","Capacidade analítica"],x:["Isolamento","Desconfiança","Excesso de racionalidade"],l:"Confiar na intuição e abrir-se ao mundo.",c:"Sabedoria"},
+ 8:{m:"aprender o uso correto do poder e do dinheiro.",d:["Liderança","Ambição","Capacidade de gestão"],x:["Materialismo","Autoritarismo","Obsessão pelo sucesso"],l:"Utilizar o poder para beneficiar os outros.",c:"Poder"},
+ 9:{m:"servir à humanidade.",d:["Compaixão","Generosidade","Idealismo"],x:["Desilusão","Excesso de entrega","Dificuldade para fechar ciclos"],l:"Aprender o desapego e o perdão.",c:"Humanidade"},
+ 11:{m:"inspirar e elevar a consciência.",d:["Intuição extraordinária","Sensibilidade espiritual","Capacidade de inspirar"],x:["Nervosismo","Ansiedade","Hipersensibilidade"],l:"Transformar a inspiração em ação concreta.",c:"Inspiração · canal espiritual"},
+ 22:{m:"materializar grandes projetos para o bem coletivo.",d:["Liderança excepcional","Visão prática","Construção em grande escala"],x:["Pressão excessiva","Medo do fracasso","Autoexigência"],l:"Converter os sonhos em realidades duradouras.",c:"Grande Construtor"}
+},
+es:{
+ 1:{m:"aprender liderazgo e independencia.",d:["Iniciativa","Creatividad","Capacidad para emprender"],x:["Ego","Impaciencia","Individualismo excesivo"],l:"Aprender a liderar sin imponer.",c:"Liderazgo"},
+ 2:{m:"desarrollar cooperación y diplomacia.",d:["Sensibilidad","Empatía","Capacidad para mediar"],x:["Dependencia emocional","Inseguridad","Miedo al conflicto"],l:"Confiar en sí mismo y mantener el equilibrio emocional.",c:"Cooperación"},
+ 3:{m:"expresarse y comunicar.",d:["Creatividad","Alegría","Talento artístico"],x:["Dispersión","Superficialidad","Exceso de optimismo"],l:"Comunicar con autenticidad y responsabilidad.",c:"Expresión"},
+ 4:{m:"construir bases sólidas.",d:["Organización","Disciplina","Perseverancia"],x:["Rigidez","Exceso de control","Miedo al cambio"],l:"Aprender a combinar estructura con flexibilidad.",c:"Construcción"},
+ 5:{m:"experimentar libertad y transformación.",d:["Adaptabilidad","Carisma","Espíritu aventurero"],x:["Inconstancia","Impulsividad","Excesos"],l:"Usar la libertad con responsabilidad.",c:"Libertad"},
+ 6:{m:"servir y cuidar.",d:["Amor","Responsabilidad","Sentido de familia"],x:["Perfeccionismo","Sacrificio excesivo","Control emocional"],l:"Aprender a cuidar sin sobreproteger.",c:"Servicio"},
+ 7:{m:"buscar conocimiento y sabiduría.",d:["Intuición","Espiritualidad","Capacidad analítica"],x:["Aislamiento","Desconfianza","Exceso de racionalidad"],l:"Confiar en la intuición y abrirse al mundo.",c:"Sabiduría"},
+ 8:{m:"aprender el uso correcto del poder y del dinero.",d:["Liderazgo","Ambición","Capacidad de gestión"],x:["Materialismo","Autoritarismo","Obsesión por el éxito"],l:"Utilizar el poder para beneficiar a otros.",c:"Poder"},
+ 9:{m:"servir a la humanidad.",d:["Compasión","Generosidad","Idealismo"],x:["Desilusión","Exceso de entrega","Dificultad para cerrar ciclos"],l:"Aprender el desapego y el perdón.",c:"Humanidad"},
+ 11:{m:"inspirar y elevar la conciencia.",d:["Intuición extraordinaria","Sensibilidad espiritual","Capacidad de inspirar"],x:["Nerviosismo","Ansiedad","Hipersensibilidad"],l:"Transformar la inspiración en acción concreta.",c:"Inspiración · canal espiritual"},
+ 22:{m:"materializar grandes proyectos para el bien colectivo.",d:["Liderazgo excepcional","Visión práctica","Construcción a gran escala"],x:["Presión excesiva","Miedo al fracaso","Autoexigencia"],l:"Convertir los sueños en realidades duraderas.",c:"Gran Constructor"}
+},
+en:{
+ 1:{m:"to learn leadership and independence.",d:["Initiative","Creativity","A gift for starting things"],x:["Ego","Impatience","Excessive individualism"],l:"To learn to lead without imposing.",c:"Leadership"},
+ 2:{m:"to develop cooperation and diplomacy.",d:["Sensitivity","Empathy","A gift for mediating"],x:["Emotional dependence","Insecurity","Fear of conflict"],l:"To trust yourself and keep emotional balance.",c:"Cooperation"},
+ 3:{m:"to express yourself and communicate.",d:["Creativity","Joy","Artistic talent"],x:["Scattered focus","Superficiality","Excessive optimism"],l:"To communicate with authenticity and responsibility.",c:"Expression"},
+ 4:{m:"to build solid foundations.",d:["Organization","Discipline","Perseverance"],x:["Rigidity","Excessive control","Fear of change"],l:"To learn to combine structure with flexibility.",c:"Building"},
+ 5:{m:"to experience freedom and transformation.",d:["Adaptability","Charisma","Adventurous spirit"],x:["Inconstancy","Impulsiveness","Excess"],l:"To use freedom with responsibility.",c:"Freedom"},
+ 6:{m:"to serve and care.",d:["Love","Responsibility","Sense of family"],x:["Perfectionism","Excessive sacrifice","Emotional control"],l:"To learn to care without overprotecting.",c:"Service"},
+ 7:{m:"to seek knowledge and wisdom.",d:["Intuition","Spirituality","Analytical ability"],x:["Isolation","Distrust","Excessive rationality"],l:"To trust your intuition and open up to the world.",c:"Wisdom"},
+ 8:{m:"to learn the right use of power and money.",d:["Leadership","Ambition","Management ability"],x:["Materialism","Authoritarianism","Obsession with success"],l:"To use power to benefit others.",c:"Power"},
+ 9:{m:"to serve humanity.",d:["Compassion","Generosity","Idealism"],x:["Disillusionment","Over-giving","Difficulty closing cycles"],l:"To learn detachment and forgiveness.",c:"Humanity"},
+ 11:{m:"to inspire and raise consciousness.",d:["Extraordinary intuition","Spiritual sensitivity","A gift for inspiring"],x:["Nervousness","Anxiety","Hypersensitivity"],l:"To turn inspiration into concrete action.",c:"Inspiration · spiritual channel"},
+ 22:{m:"to bring great projects to life for the collective good.",d:["Exceptional leadership","Practical vision","Building on a large scale"],x:["Excessive pressure","Fear of failure","Self-demand"],l:"To turn dreams into lasting realities.",c:"Master Builder"}
+}
+};
+
+/* Linha concisa do Número de Expressão */
+const EXPR = {
+pt:{
+ 1:"Você se expressa com liderança e originalidade — abre caminhos com a própria voz.",
+ 2:"Você se expressa com sensibilidade e tato — sua força está em unir e harmonizar.",
+ 3:"Você se expressa com criatividade e palavra — comunica, encanta e inspira.",
+ 4:"Você se expressa com método e confiabilidade — sua palavra constrói o que dura.",
+ 5:"Você se expressa com versatilidade e movimento — comunica liberdade e mudança.",
+ 6:"Você se expressa com cuidado e responsabilidade — acolhe e harmoniza os ambientes.",
+ 7:"Você se expressa com profundidade e análise — busca sentido antes das palavras.",
+ 8:"Você se expressa com autoridade e foco — sua presença organiza e realiza.",
+ 9:"Você se expressa com generosidade e amplitude — sua palavra acolhe a todos.",
+ 11:"Você se expressa como inspiração para os outros — uma sensibilidade que ilumina.",
+ 22:"Você se expressa como realizador de grandes ideias — visão que vira obra concreta."
+},
+es:{
+ 1:"Te expresás con liderazgo y originalidad — abrís caminos con tu propia voz.",
+ 2:"Te expresás con sensibilidad y tacto — tu fuerza está en unir y armonizar.",
+ 3:"Te expresás con creatividad y palabra — comunicás, encantás e inspirás.",
+ 4:"Te expresás con método y confiabilidad — tu palabra construye lo que perdura.",
+ 5:"Te expresás con versatilidad y movimiento — comunicás libertad y cambio.",
+ 6:"Te expresás con cuidado y responsabilidad — acogés y armonizás los ambientes.",
+ 7:"Te expresás con profundidad y análisis — buscás sentido antes de las palabras.",
+ 8:"Te expresás con autoridad y foco — tu presencia organiza y realiza.",
+ 9:"Te expresás con generosidad y amplitud — tu palabra acoge a todos.",
+ 11:"Te expresás como inspiración para los demás — una sensibilidad que ilumina.",
+ 22:"Te expresás como realizador de grandes ideas — visión que se vuelve obra concreta."
+},
+en:{
+ 1:"You express yourself with leadership and originality — you open paths with your own voice.",
+ 2:"You express yourself with sensitivity and tact — your strength lies in uniting and harmonizing.",
+ 3:"You express yourself with creativity and words — you communicate, delight and inspire.",
+ 4:"You express yourself with method and reliability — your word builds what lasts.",
+ 5:"You express yourself with versatility and movement — you convey freedom and change.",
+ 6:"You express yourself with care and responsibility — you welcome and harmonize your surroundings.",
+ 7:"You express yourself with depth and analysis — you seek meaning before words.",
+ 8:"You express yourself with authority and focus — your presence organizes and achieves.",
+ 9:"You express yourself with generosity and breadth — your word welcomes everyone.",
+ 11:"You express yourself as an inspiration to others — a sensitivity that lights the way.",
+ 22:"You express yourself as a builder of great ideas — vision that becomes concrete work."
+}
+};
+
+let lang = 'pt';
+let lastResult = null;
+
+/* Detecta o idioma do navegador: en → inglês, es → espanhol, senão português */
+function detectLang(){
+  const nav = (navigator.language || navigator.userLanguage || 'pt').toLowerCase();
+  if(nav.startsWith('en')) return 'en';
+  if(nav.startsWith('es')) return 'es';
+  return 'pt';
+}
+
+function setLang(l){
+  lang = l;
+  document.documentElement.lang = l === 'pt' ? 'pt-BR' : (l === 'es' ? 'es-AR' : 'en');
+  document.getElementById('btn-pt').classList.toggle('active', l==='pt');
+  document.getElementById('btn-es').classList.toggle('active', l==='es');
+  document.getElementById('btn-en').classList.toggle('active', l==='en');
+  const t = I18N[l];
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const k = el.getAttribute('data-i18n');
+    if(t[k]) el.textContent = t[k];
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(el=>{
+    const k = el.getAttribute('data-i18n-html');
+    if(t[k]) el.innerHTML = t[k];
+  });
+  document.querySelectorAll('[data-i18n-ph]').forEach(el=>{
+    const k = el.getAttribute('data-i18n-ph');
+    if(t[k]) el.placeholder = t[k];
+  });
+  document.querySelectorAll('[data-i18n-aria]').forEach(el=>{
+    const k = el.getAttribute('data-i18n-aria');
+    if(t[k]) el.setAttribute('aria-label', t[k]);
+  });
+  // Biografia (parágrafos)
+  const bioBox = document.getElementById('bio-text');
+  if(bioBox && t.bio){
+    bioBox.innerHTML = '';
+    t.bio.forEach(par=>{ const p=document.createElement('p'); p.textContent=par; bioBox.appendChild(p); });
+  }
+  updateWaLinks();
+  if(lastResult) renderResult(lastResult);
+}
+
+function waUrl(msg){
+  return `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+}
+function emailUrl(subject, body){
+  return `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
+function injectEmailButtons(){
+  document.querySelectorAll('.wa-plan').forEach(wa=>{
+    const em = document.createElement('a');
+    em.className = 'btn btn-email email-plan';
+    em.setAttribute('data-plan', wa.getAttribute('data-plan'));
+    wa.insertAdjacentElement('afterend', em);
+  });
+  const waR = document.getElementById('wa-result');
+  if(waR && !document.getElementById('email-result')){
+    const em = document.createElement('a');
+    em.className = 'btn btn-line btn-email';
+    em.id = 'email-result';
+    waR.insertAdjacentElement('afterend', em);
+  }
+}
+
+function updateWaLinks(){
+  const t = I18N[lang];
+  document.getElementById('wa-float').href = waUrl(t.wa_general);
+
+  document.querySelectorAll('.wa-plan').forEach(a=>{
+    let plan = a.getAttribute('data-plan');
+    if(t.plan_names) plan = t.plan_names[plan] || plan;
+    a.href = waUrl(t.wa_plan.replace('{plan}', plan));
+  });
+  document.querySelectorAll('.email-plan').forEach(a=>{
+    let plan = a.getAttribute('data-plan');
+    if(t.plan_names) plan = t.plan_names[plan] || plan;
+    a.href = emailUrl(t.email_subj_plan.replace('{plan}', plan), t.wa_plan.replace('{plan}', plan));
+    a.textContent = t.email_plan_label;
+  });
+
+  const r = document.getElementById('wa-result');
+  const re = document.getElementById('email-result');
+  if(lastResult){
+    const waMsg = t.wa_result.replace('{d}', lastResult.destino).replace('{e}', lastResult.expressao);
+    r.href = waUrl(waMsg);
+    if(re){ re.href = emailUrl(t.email_subj_result, waMsg); }
+  } else {
+    r.href = waUrl(t.wa_general);
+    if(re){ re.href = emailUrl(t.email_subj_result, t.wa_general); }
+  }
+  if(re){ re.textContent = t.email_result_label; }
+
+  const wv = document.querySelector('.wa-voucher');
+  if(wv){ wv.href = waUrl(t.wa_voucher); }
+}
+
+/* ───────────────── numerologia pitagórica ───────────────── */
+const PYTH = {a:1,j:1,s:1,b:2,k:2,t:2,c:3,l:3,u:3,d:4,m:4,v:4,e:5,n:5,w:5,f:6,o:6,x:6,g:7,p:7,y:7,h:8,q:8,z:8,i:9,r:9};
+
+function normalize(name){
+  return name.toLowerCase()
+    .normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+    .replace(/[^a-z]/g,'');
+}
+function reduce(n){
+  while(n > 9 && n !== 11 && n !== 22){
+    n = String(n).split('').reduce((s,d)=>s+Number(d),0);
+  }
+  return n;
+}
+function destinyFromDate(iso){
+  const digits = iso.replace(/\D/g,'').split('').map(Number);
+  return reduce(digits.reduce((s,d)=>s+d,0));
+}
+function expressionFromName(name){
+  const letters = normalize(name);
+  return reduce(letters.split('').reduce((s,ch)=>s+(PYTH[ch]||0),0));
+}
+function karmicLessons(name){
+  const present = new Set(normalize(name).split('').map(ch=>PYTH[ch]).filter(Boolean));
+  const missing = [];
+  for(let i=1;i<=9;i++) if(!present.has(i)) missing.push(i);
+  return missing;
+}
+
+function calcular(){
+  const t = I18N[lang];
+  const nome = document.getElementById('nome').value.trim();
+  const dia = parseInt(document.getElementById('dia').value, 10);
+  const mes = parseInt(document.getElementById('mes').value, 10);
+  const ano = parseInt(document.getElementById('ano').value, 10);
+  const anoAtual = new Date().getFullYear();
+  if(!nome || normalize(nome).length < 2){ alert(t.err_name); return; }
+  if(!dia || !mes || !ano || dia<1 || dia>31 || mes<1 || mes>12 || ano<1900 || ano>anoAtual){
+    alert(t.err_date); return;
+  }
+  const dt = new Date(ano, mes-1, dia);
+  if(dt.getDate()!==dia || dt.getMonth()!==mes-1 || dt.getFullYear()!==ano){
+    alert(t.err_date); return;
+  }
+  const iso = ano + '-' + String(mes).padStart(2,'0') + '-' + String(dia).padStart(2,'0');
+  lastResult = {
+    destino: destinyFromDate(iso),
+    expressao: expressionFromName(nome),
+    karmic: karmicLessons(nome)
+  };
+  renderResult(lastResult);
+  const res = document.getElementById('resultado');
+  res.classList.add('show');
+  requestAnimationFrame(()=>{
+    setTimeout(()=>{
+      const headerH = (document.querySelector('header')||{}).offsetHeight || 64;
+      const y = res.getBoundingClientRect().top + window.pageYOffset - headerH - 16;
+      window.scrollTo({top: y, behavior: 'smooth'});
+    }, 80);
+  });
+}
+
+function setupDateInputs(){
+  const dia = document.getElementById('dia');
+  const mes = document.getElementById('mes');
+  const ano = document.getElementById('ano');
+  const onlyDigits = el => el.value = el.value.replace(/\D/g,'');
+  [dia,mes,ano].forEach(el=>el && el.addEventListener('input', ()=>onlyDigits(el)));
+  if(dia) dia.addEventListener('input', ()=>{ if(dia.value.length===2) mes.focus(); });
+  if(mes) mes.addEventListener('input', ()=>{ if(mes.value.length===2) ano.focus(); });
+}
+
+function renderResult(r){
+  const t = I18N[lang];
+  const dest = DEST[lang][r.destino];
+  const expr = EXPR[lang][r.expressao];
+  document.getElementById('num-destino').textContent = r.destino;
+  document.getElementById('num-expressao').textContent = r.expressao;
+
+  document.getElementById('clave-destino').textContent = dest ? dest.c : '';
+  document.getElementById('clave-expressao').textContent = (DEST[lang][r.expressao]||{}).c || '';
+  document.getElementById('dest-mision').textContent = dest ? dest.m : '';
+  document.getElementById('dest-leccion').textContent = dest ? dest.l : '';
+  const ulD = document.getElementById('dest-dones');
+  const ulX = document.getElementById('dest-desafios');
+  ulD.innerHTML = ''; ulX.innerHTML = '';
+  if(dest){
+    dest.d.forEach(v=>{ const li=document.createElement('li'); li.textContent=v; ulD.appendChild(li); });
+    dest.x.forEach(v=>{ const li=document.createElement('li'); li.textContent=v; ulX.appendChild(li); });
+  }
+
+  document.getElementById('interp-expressao').textContent = expr || '';
+
+  const chips = document.getElementById('karmic-chips');
+  chips.innerHTML = '';
+  if(r.karmic.length === 0){
+    document.getElementById('karmic-text').textContent = t.karmic_none;
+  } else {
+    document.getElementById('karmic-text').textContent = t.karmic_some;
+    r.karmic.forEach(n=>{
+      const c = document.createElement('span');
+      c.className = 'chip'; c.textContent = n;
+      chips.appendChild(c);
+    });
+  }
+  updateWaLinks();
+}
+
+injectEmailButtons();
+setupDateInputs();
+setLang(detectLang());   // detecta idioma do navegador (en/es/pt) e renderiza tudo
+</script>
+</body>
+</html>
