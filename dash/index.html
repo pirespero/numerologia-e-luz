@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#FBF6EE">
+<title>Numerologia e Luz — Links rápidos</title>
+<meta name="description" content="Links rápidos para a calculadora, o Voucher e as cartas numerológicas de Anahí Picerno.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Karla:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#FBF6EE;
+  --white:#FFFDF9;
+  --purple:#3A2A5D;
+  --gold:#B6893A;
+  --gold-light:#D7B878;
+  --lavender-soft:#EAE3F6;
+  --text:#4A3D66;
+  --line:rgba(182,137,58,.32);
+}
+*{box-sizing:border-box}
+html{min-height:100%;background:var(--ivory)}
+body{
+  min-width:320px;min-height:100vh;margin:0;padding:24px;
+  color:var(--text);background:var(--ivory);
+  font:17px/1.55 'Karla',sans-serif;
+  -webkit-font-smoothing:antialiased
+}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.page{width:min(100%,1120px);margin:0 auto}
+.sr-only{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip:rect(0,0,0,0);white-space:nowrap;border:0
+}
+.header{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  margin:0 0 24px
+}
+.brand{
+  flex:none;color:var(--purple);font:500 1.18rem/1.1 'Cormorant Garamond',serif;
+  letter-spacing:.12em;text-decoration:none;text-transform:uppercase;white-space:nowrap
+}
+.brand em{color:var(--gold);font-style:normal}
+.languages{
+  display:flex;align-items:center;gap:3px;padding:4px;
+  border:1px solid var(--line);border-radius:999px;background:var(--white)
+}
+.languages button{
+  display:flex;align-items:center;gap:5px;padding:7px 9px;
+  border:0;border-radius:999px;color:var(--text);background:transparent;
+  font:600 .76rem 'Karla',sans-serif;cursor:pointer
+}
+.languages button[aria-pressed="true"]{color:var(--ivory);background:var(--purple)}
+.flag{font-size:.95rem;line-height:1}
+.top-grid{
+  display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);
+  grid-template-rows:minmax(238px,auto) minmax(260px,auto);gap:18px
+}
+.card{
+  overflow:hidden;border:1px solid var(--line);border-radius:26px;
+  box-shadow:0 10px 28px rgba(58,42,93,.055)
+}
+.photo-card{
+  position:relative;grid-row:span 2;min-height:516px;
+  color:var(--white);background:var(--purple)
+}
+.photo-card img{
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;object-position:center 39%
+}
+.photo-card::after{
+  position:absolute;inset:28% 0 0;content:"";
+  background:linear-gradient(180deg,transparent 0%,rgba(42,30,69,.28) 32%,rgba(42,30,69,.96) 100%)
+}
+.photo-copy{position:absolute;z-index:1;right:26px;bottom:25px;left:26px}
+.photo-copy h1{
+  margin:0;color:var(--white);font:500 clamp(2.2rem,4.2vw,3.8rem)/.98 'Cormorant Garamond',serif
+}
+.role{
+  margin:11px 0 4px;color:var(--gold-light);font-size:.76rem;
+  font-weight:600;letter-spacing:.2em;text-transform:uppercase
+}
+.tagline{margin:0;font:italic 1.12rem/1.3 'Cormorant Garamond',serif;color:var(--white)}
+.calc-card{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:clamp(20px,3vw,30px);color:var(--white);background:var(--purple)
+}
+.calc-copy{max-width:330px}
+.calc-card h2{
+  margin:0 0 7px;color:var(--white);font:500 clamp(1.7rem,3vw,2.25rem)/1.02 'Cormorant Garamond',serif
+}
+.calc-card p{margin:0 0 17px;color:rgba(255,253,249,.83);font-size:.92rem}
+.button{
+  display:inline-flex;min-height:44px;align-items:center;justify-content:center;gap:8px;
+  padding:10px 18px;border:1px solid transparent;border-radius:999px;
+  color:var(--white);background:var(--purple);font-size:.76rem;font-weight:600;
+  letter-spacing:.065em;text-align:center;text-decoration:none;text-transform:uppercase;
+  transition:transform .18s ease,background .18s ease
+}
+.button:hover{transform:translateY(-2px);background:#2A1E45}
+.button-white{color:var(--purple);background:var(--white)}
+.button-white:hover{background:#F5EDE0}
+.calc-card .button{color:var(--purple);background:var(--white)}
+.calc-card .button:hover{background:#F5EDE0}
+.number-mark{
+  position:relative;display:grid;flex:none;width:clamp(92px,12vw,142px);
+  aspect-ratio:1;place-items:center;border:2px dotted var(--gold-light);
+  border-radius:50%;color:var(--gold-light);font:500 clamp(3.2rem,6vw,5.1rem)/1 'Cormorant Garamond',serif
+}
+.number-mark::after{
+  position:absolute;top:15%;right:9%;content:"✦";color:var(--gold-light);font-size:1rem
+}
+.voucher-card{display:flex;flex-direction:column;background:var(--white)}
+.voucher-image{
+  display:grid;flex:none;height:clamp(138px,17vw,174px);place-items:center;
+  overflow:hidden;background:var(--ivory)
+}
+.voucher-image img{display:block;width:100%;height:100%;object-fit:contain}
+.voucher-copy{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:15px 20px 19px}
+.voucher-copy h2,.charts-copy h2,.contact-card h2{
+  margin:0 0 6px;color:var(--purple);font:500 1.75rem/1.05 'Cormorant Garamond',serif
+}
+.voucher-copy p{margin:0 0 12px;font-size:.9rem;font-weight:300}
+.voucher-copy .button{margin-top:auto}
+.charts-card{
+  display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);
+  align-items:center;gap:26px;margin-top:18px;padding:clamp(22px,3.5vw,36px);
+  background:var(--lavender-soft)
+}
+.charts-copy h2{font-size:clamp(1.9rem,3.5vw,2.6rem)}
+.charts-copy p{margin:8px 0 19px;font-weight:300}
+.plan-links{display:grid;gap:10px}
+.plan-link{
+  display:flex;min-height:52px;align-items:center;justify-content:space-between;gap:12px;
+  padding:10px 16px;border:1px solid rgba(182,137,58,.25);border-radius:16px;
+  color:var(--purple);background:var(--white);font-weight:500;text-decoration:none;
+  transition:transform .18s ease,border-color .18s ease
+}
+.plan-link:hover{transform:translateX(3px);border-color:var(--gold)}
+.plan-link span:last-child{color:var(--gold);font-size:1.15rem}
+.contact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.contact-card{
+  display:flex;min-height:112px;align-items:center;justify-content:space-between;gap:18px;
+  padding:22px 24px;border:1px solid var(--line);border-radius:26px;
+  background:var(--white);text-decoration:none;transition:transform .18s ease,box-shadow .18s ease
+}
+.contact-card:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(58,42,93,.1)}
+.contact-card h2{margin-bottom:3px;font-size:1.65rem}
+.contact-card p{margin:0;font-size:.9rem;font-weight:300}
+.contact-card .arrow{
+  display:grid;flex:none;width:42px;aspect-ratio:1;place-items:center;
+  border:1px solid var(--line);border-radius:50%;color:var(--gold);font-size:1.2rem
+}
+footer{padding:24px 0 6px;text-align:center}
+footer a{color:var(--text);font-size:.8rem;text-decoration:underline;text-underline-offset:3px}
+footer a:hover{color:var(--gold)}
+@media(max-width:767px){
+  body{padding:18px}
+  .header{margin-bottom:18px}
+  .top-grid{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;gap:14px}
+  .photo-card{grid-row:auto;min-height:0;aspect-ratio:.96}
+  .photo-card img{object-position:center 39%}
+  .photo-copy{right:20px;bottom:20px;left:20px}
+  .photo-copy h1{font-size:clamp(2.3rem,9vw,3.1rem)}
+  .calc-card{min-height:224px;padding:22px}
+  .number-mark{width:clamp(88px,24vw,124px)}
+  .voucher-image{height:auto;aspect-ratio:1.8}
+  .voucher-copy{padding:17px 19px 20px}
+  .charts-card{grid-template-columns:minmax(0,1fr);gap:17px;margin-top:14px;padding:22px}
+  .charts-copy p{margin:7px 0 15px}
+  .contact-grid{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:14px}
+  .contact-card{min-height:92px;padding:18px 20px}
+  footer{padding-top:20px}
+}
+@media(max-width:390px){
+  body{padding:14px}
+  .header{gap:7px}
+  .brand{font-size:.93rem;letter-spacing:.08em}
+  .languages{gap:1px;padding:3px}
+  .languages button{gap:3px;padding:7px 6px;font-size:.7rem}
+  .flag{font-size:.82rem}
+  .calc-card{gap:9px;padding:18px}
+  .calc-card h2{font-size:1.65rem}
+  .number-mark{width:78px;font-size:3rem}
+  .number-mark::after{top:12%;right:5%;font-size:.8rem}
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="header">
+    <a class="brand" href="/" aria-label="Numerologia e Luz">Numerologia <em>e Luz</em></a>
+    <div class="languages" role="group" data-i18n-aria="language_group" aria-label="Idioma">
+      <button type="button" data-lang="pt" data-i18n-aria="lang_pt" aria-label="Português" aria-pressed="false"><span class="flag" aria-hidden="true">🇧🇷</span>PT</button>
+      <button type="button" data-lang="es" data-i18n-aria="lang_es" aria-label="Español" aria-pressed="false"><span class="flag" aria-hidden="true">🇦🇷</span>ES</button>
+      <button type="button" data-lang="en" data-i18n-aria="lang_en" aria-label="English" aria-pressed="false"><span class="flag" aria-hidden="true">🇺🇸</span>EN</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="top-grid">
+      <article class="card photo-card">
+        <img src="/assets/anahi.jpg" data-i18n-alt="portrait_alt" alt="Anahí Picerno">
+        <div class="photo-copy">
+          <h1>Anahí Picerno</h1>
+          <p class="role" data-i18n="role">Numeróloga</p>
+          <p class="tagline" data-i18n="tagline">Autoconhecimento através dos números</p>
+        </div>
+      </article>
+
+      <section class="card calc-card" aria-labelledby="calc-title">
+        <div class="calc-copy">
+          <h2 id="calc-title" data-i18n="calc_title">Calcule seus números grátis</h2>
+          <p data-i18n="calc_text">Destino, Expressão e Lições Kármicas em 1 minuto</p>
+          <a class="button button-white" href="/#calculadora" data-i18n="calc_button">Calcular agora →</a>
+        </div>
+        <div class="number-mark" aria-hidden="true">7</div>
+      </section>
+
+      <section class="card voucher-card" aria-labelledby="voucher-title">
+        <div class="voucher-image">
+          <img src="/assets/voucher.jpg" data-i18n-alt="voucher_alt" alt="Voucher de Numerologia">
+        </div>
+        <div class="voucher-copy">
+          <h2 id="voucher-title" data-i18n="voucher_title">Presenteie com um Voucher</h2>
+          <p data-i18n="voucher_text">Um presente especial para uma jornada de autoconhecimento.</p>
+          <a class="button" href="#" target="_blank" rel="noopener" data-wa="wa_voucher" data-i18n="voucher_button">Comprar aqui →</a>
+        </div>
+      </section>
+    </div>
+
+    <section class="card charts-card" aria-labelledby="charts-title">
+      <div class="charts-copy">
+        <h2 id="charts-title" data-i18n="charts_title">Cartas numerológicas</h2>
+        <p data-i18n="charts_text">Análise feita à mão, entregue em PDF.</p>
+        <a class="button" href="#" target="_blank" rel="noopener" data-wa="wa_charts" data-i18n="charts_button">Pedir pelo WhatsApp →</a>
+      </div>
+      <div class="plan-links">
+        <a class="plan-link" href="#" target="_blank" rel="noopener" data-wa="wa_essential"><span data-i18n="plan_essential">Essencial</span><span aria-hidden="true">↗</span></a>
+        <a class="plan-link" href="#" target="_blank" rel="noopener" data-wa="wa_complete"><span data-i18n="plan_complete">Completa</span><span aria-hidden="true">↗</span></a>
+        <a class="plan-link" href="#" target="_blank" rel="noopener" data-wa="wa_premium"><span data-i18n="plan_premium">Premium + Sessão</span><span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="contact-grid" aria-labelledby="contact-title">
+      <h2 class="sr-only" id="contact-title" data-i18n="contact_label">Contato</h2>
+      <a class="card contact-card" id="whatsapp-link" href="#" target="_blank" rel="noopener" data-wa="wa_contact">
+        <span>
+          <h2>WhatsApp</h2>
+          <p data-i18n="contact_whatsapp">Falar agora</p>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="card contact-card" id="email-link" href="mailto:anipicerno@gmail.com">
+        <span>
+          <h2 data-i18n="email_title">Falar por e-mail</h2>
+          <p>anipicerno@gmail.com</p>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </section>
+  </main>
+
+  <footer><a href="/" data-i18n="back">Numerologia e Luz</a></footer>
+</div>
+<script>
+const WHATSAPP = "5571984911898";
+const DASH_I18N = {
+  pt:{
+    page_title:"Numerologia e Luz — Links rápidos",
+    language_group:"Idioma",
+    lang_pt:"Português",lang_es:"Espanhol",lang_en:"Inglês",
+    contact_label:"Contato",
+    portrait_alt:"Anahí Picerno",voucher_alt:"Voucher de Numerologia",
+    role:"Numeróloga",tagline:"Autoconhecimento através dos números",
+    calc_title:"Calcule seus números grátis",
+    calc_text:"Destino, Expressão e Lições Kármicas em 1 minuto",
+    calc_button:"Calcular agora →",
+    voucher_title:"Presenteie com um Voucher",
+    voucher_text:"Um presente especial para uma jornada de autoconhecimento.",
+    voucher_button:"Comprar aqui →",
+    charts_title:"Cartas numerológicas",
+    charts_text:"Análise feita à mão, entregue em PDF.",
+    charts_button:"Pedir pelo WhatsApp →",
+    plan_essential:"Essencial",plan_complete:"Completa",plan_premium:"Premium + Sessão",
+    contact_whatsapp:"Falar agora",email_title:"Falar por e-mail",back:"Numerologia e Luz",
+    wa_voucher:"Olá! Quero presentear alguém com um Voucher de Numerologia. Pode me ajudar? ✨",
+    wa_charts:"Olá! Quero saber mais sobre as cartas numerológicas. ✨",
+    wa_essential:"Olá! Tenho interesse na Carta Essencial. Pode me passar mais informações? ✨",
+    wa_complete:"Olá! Tenho interesse na Carta Completa. Pode me passar mais informações? ✨",
+    wa_premium:"Olá! Tenho interesse na Carta Premium + Sessão. Pode me passar mais informações? ✨",
+    wa_contact:"Olá! Quero saber mais sobre a Numerologia e Luz. ✨",
+    email_subject:"Contato — Numerologia e Luz"
+  },
+  es:{
+    page_title:"Numerología y Luz — Accesos rápidos",
+    language_group:"Idioma",
+    lang_pt:"Portugués",lang_es:"Español",lang_en:"Inglés",
+    contact_label:"Contacto",
+    portrait_alt:"Anahí Picerno",voucher_alt:"Voucher de Numerología",
+    role:"Numeróloga",tagline:"Autoconocimiento a través de los números",
+    calc_title:"Calculá tus números gratis",
+    calc_text:"Destino, Expresión y Lecciones Kármicas en 1 minuto",
+    calc_button:"Calcular ahora →",
+    voucher_title:"Regalá un Voucher",
+    voucher_text:"Un regalo especial para un viaje de autoconocimiento.",
+    voucher_button:"Comprar aquí →",
+    charts_title:"Cartas numerológicas",
+    charts_text:"Análisis hecho a mano, entregado en PDF.",
+    charts_button:"Consultar por WhatsApp →",
+    plan_essential:"Esencial",plan_complete:"Completa",plan_premium:"Premium + Sesión",
+    contact_whatsapp:"Hablame ahora",email_title:"Escribime por mail",back:"Numerología y Luz",
+    wa_voucher:"¡Hola! Quiero regalarle a alguien un Voucher de Numerología. ¿Me ayudás? ✨",
+    wa_charts:"¡Hola! Quiero saber más sobre las cartas numerológicas. ✨",
+    wa_essential:"¡Hola! Me interesa la Carta Esencial. ¿Me pasás más información? ✨",
+    wa_complete:"¡Hola! Me interesa la Carta Completa. ¿Me pasás más información? ✨",
+    wa_premium:"¡Hola! Me interesa la Carta Premium + Sesión. ¿Me pasás más información? ✨",
+    wa_contact:"¡Hola! Quiero saber más sobre Numerología y Luz. ✨",
+    email_subject:"Contacto — Numerología y Luz"
+  },
+  en:{
+    page_title:"Numerologia e Luz — Quick links",
+    language_group:"Language",
+    lang_pt:"Portuguese",lang_es:"Spanish",lang_en:"English",
+    contact_label:"Contact",
+    portrait_alt:"Anahí Picerno",voucher_alt:"Numerology voucher",
+    role:"Numerologist",tagline:"Self-knowledge through numbers",
+    calc_title:"Calculate your numbers for free",
+    calc_text:"Destiny, Expression and Karmic Lessons in 1 minute",
+    calc_button:"Calculate now →",
+    voucher_title:"Give the gift of a Voucher",
+    voucher_text:"A thoughtful gift for a journey of self-discovery.",
+    voucher_button:"Get a Voucher →",
+    charts_title:"Numerology charts",
+    charts_text:"A personal, handcrafted reading delivered as a PDF.",
+    charts_button:"Ask on WhatsApp →",
+    plan_essential:"Essential",plan_complete:"Complete",plan_premium:"Premium + Session",
+    contact_whatsapp:"Talk now",email_title:"Get in touch by email",back:"Numerologia e Luz",
+    wa_voucher:"Hi! I'd like to give someone a Numerology Voucher. Could you help me? ✨",
+    wa_charts:"Hi! I'd like to know more about the numerology charts. ✨",
+    wa_essential:"Hi! I'm interested in the Essential Chart. Could you share more information? ✨",
+    wa_complete:"Hi! I'm interested in the Complete Chart. Could you share more information? ✨",
+    wa_premium:"Hi! I'm interested in the Premium + Session Chart. Could you share more information? ✨",
+    wa_contact:"Hi! I'd like to know more about Numerologia e Luz. ✨",
+    email_subject:"Contact — Numerologia e Luz"
+  }
+};
+
+function setLang(language){
+  const text = DASH_I18N[language];
+  document.documentElement.lang = language === "pt" ? "pt-BR" : language === "es" ? "es-AR" : "en";
+  document.title = text.page_title;
+  document.querySelectorAll("[data-i18n]").forEach(element=>{
+    element.textContent = text[element.dataset.i18n];
+  });
+  document.querySelectorAll("[data-i18n-alt]").forEach(element=>{
+    element.alt = text[element.dataset.i18nAlt];
+  });
+  document.querySelectorAll("[data-i18n-aria]").forEach(element=>{
+    element.setAttribute("aria-label", text[element.dataset.i18nAria]);
+  });
+  document.querySelectorAll("[data-lang]").forEach(button=>{
+    button.setAttribute("aria-pressed", String(button.dataset.lang === language));
+  });
+  document.querySelectorAll("[data-wa]").forEach(link=>{
+    link.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(text[link.dataset.wa]);
+  });
+  document.getElementById("email-link").href =
+    "mailto:anipicerno@gmail.com?subject=" + encodeURIComponent(text.email_subject);
+}
+
+document.querySelectorAll("[data-lang]").forEach(button=>{
+  button.addEventListener("click", ()=>setLang(button.dataset.lang));
+});
+const browserLanguage = (navigator.language || "pt").toLowerCase();
+setLang(browserLanguage.startsWith("es") ? "es" : browserLanguage.startsWith("en") ? "en" : "pt");
+</script>
+</body>
+</html>
