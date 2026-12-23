@@ -65,7 +65,7 @@ a{color:inherit}
 }
 .photo-card{
   position:relative;grid-row:span 2;min-height:516px;
-  color:var(--white);background:var(--purple)
+  color:var(--white);background:var(--purple);text-decoration:none
 }
 .photo-card img{
   position:absolute;inset:0;width:100%;height:100%;
@@ -202,14 +202,14 @@ footer a:hover{color:var(--gold)}
 
   <main>
     <div class="top-grid">
-      <article class="card photo-card">
+      <a class="card photo-card" href="/site/#numerologa">
         <img src="/assets/anahi.jpg" data-i18n-alt="portrait_alt" alt="Anahí Picerno">
         <div class="photo-copy">
           <h1>Anahí Picerno</h1>
           <p class="role" data-i18n="role">Numeróloga</p>
           <p class="tagline" data-i18n="tagline">Autoconhecimento através dos números</p>
         </div>
-      </article>
+      </a>
 
       <section class="card calc-card" aria-labelledby="calc-title">
         <div class="calc-copy">
@@ -227,7 +227,7 @@ footer a:hover{color:var(--gold)}
         <div class="voucher-copy">
           <h2 id="voucher-title" data-i18n="voucher_title">Presenteie com um Voucher</h2>
           <p data-i18n="voucher_text">Um presente especial para uma jornada de autoconhecimento.</p>
-          <a class="button" href="#" target="_blank" rel="noopener" data-wa="wa_voucher" data-i18n="voucher_button">Comprar aqui →</a>
+          <a class="button" href="/site/#voucher" data-i18n="voucher_button">Ver detalhes →</a>
         </div>
       </section>
     </div>
@@ -236,12 +236,12 @@ footer a:hover{color:var(--gold)}
       <div class="charts-copy">
         <h2 id="charts-title" data-i18n="charts_title">Cartas numerológicas</h2>
         <p data-i18n="charts_text">Análise feita à mão, entregue em PDF.</p>
-        <a class="button" href="#" target="_blank" rel="noopener" data-wa="wa_charts" data-i18n="charts_button">Pedir pelo WhatsApp →</a>
+        <a class="button" href="/site/#pacotes" data-i18n="charts_button">Ver detalhes das cartas →</a>
       </div>
       <div class="plan-links">
-        <a class="plan-link" href="#" target="_blank" rel="noopener" data-wa="wa_essential"><span data-i18n="plan_essential">Essencial</span><span aria-hidden="true">↗</span></a>
-        <a class="plan-link" href="#" target="_blank" rel="noopener" data-wa="wa_complete"><span data-i18n="plan_complete">Completa</span><span aria-hidden="true">↗</span></a>
-        <a class="plan-link" href="#" target="_blank" rel="noopener" data-wa="wa_premium"><span data-i18n="plan_premium">Premium + Sessão</span><span aria-hidden="true">↗</span></a>
+        <a class="plan-link" href="/site/#carta-essencial"><span data-i18n="plan_essential">Essencial</span><span aria-hidden="true">→</span></a>
+        <a class="plan-link" href="/site/#carta-completa"><span data-i18n="plan_complete">Completa</span><span aria-hidden="true">→</span></a>
+        <a class="plan-link" href="/site/#carta-premium"><span data-i18n="plan_premium">Premium + Sessão</span><span aria-hidden="true">→</span></a>
       </div>
     </section>
 
@@ -268,6 +268,7 @@ footer a:hover{color:var(--gold)}
 </div>
 <script>
 const WHATSAPP = "5571984911898";
+const LANG_STORAGE_KEY = "numerologia-e-luz-lang";
 const DASH_I18N = {
   pt:{
     page_title:"Numerologia e Luz — Links rápidos",
@@ -281,10 +282,10 @@ const DASH_I18N = {
     calc_button:"Calcular agora →",
     voucher_title:"Presenteie com um Voucher",
     voucher_text:"Um presente especial para uma jornada de autoconhecimento.",
-    voucher_button:"Comprar aqui →",
+    voucher_button:"Ver detalhes →",
     charts_title:"Cartas numerológicas",
     charts_text:"Análise feita à mão, entregue em PDF.",
-    charts_button:"Pedir pelo WhatsApp →",
+    charts_button:"Ver detalhes das cartas →",
     plan_essential:"Essencial",plan_complete:"Completa",plan_premium:"Premium + Sessão",
     contact_whatsapp:"Falar agora",email_title:"Falar por e-mail",back:"Ver site completo",
     wa_voucher:"Olá! Quero presentear alguém com um Voucher de Numerologia. Pode me ajudar? ✨",
@@ -307,10 +308,10 @@ const DASH_I18N = {
     calc_button:"Calcular ahora →",
     voucher_title:"Regalá un Voucher",
     voucher_text:"Un regalo especial para un viaje de autoconocimiento.",
-    voucher_button:"Comprar aquí →",
+    voucher_button:"Ver detalles →",
     charts_title:"Cartas numerológicas",
     charts_text:"Análisis hecho a mano, entregado en PDF.",
-    charts_button:"Consultar por WhatsApp →",
+    charts_button:"Ver detalles de las cartas →",
     plan_essential:"Esencial",plan_complete:"Completa",plan_premium:"Premium + Sesión",
     contact_whatsapp:"Hablame ahora",email_title:"Escribime por mail",back:"Ver sitio completo",
     wa_voucher:"¡Hola! Quiero regalarle a alguien un Voucher de Numerología. ¿Me ayudás? ✨",
@@ -333,10 +334,10 @@ const DASH_I18N = {
     calc_button:"Calculate now →",
     voucher_title:"Give the gift of a Voucher",
     voucher_text:"A thoughtful gift for a journey of self-discovery.",
-    voucher_button:"Get a Voucher →",
+    voucher_button:"View details →",
     charts_title:"Numerology charts",
     charts_text:"A personal, handcrafted reading delivered as a PDF.",
-    charts_button:"Ask on WhatsApp →",
+    charts_button:"View chart details →",
     plan_essential:"Essential",plan_complete:"Complete",plan_premium:"Premium + Session",
     contact_whatsapp:"Talk now",email_title:"Get in touch by email",back:"View full site",
     wa_voucher:"Hi! I'd like to give someone a Numerology Voucher. Could you help me? ✨",
@@ -351,6 +352,7 @@ const DASH_I18N = {
 
 function setLang(language){
   const text = DASH_I18N[language];
+  localStorage.setItem(LANG_STORAGE_KEY, language);
   document.documentElement.lang = language === "pt" ? "pt-BR" : language === "es" ? "es-AR" : "en";
   document.title = text.page_title;
   document.querySelectorAll("[data-i18n]").forEach(element=>{
@@ -376,7 +378,8 @@ document.querySelectorAll("[data-lang]").forEach(button=>{
   button.addEventListener("click", ()=>setLang(button.dataset.lang));
 });
 const browserLanguage = (navigator.language || "pt").toLowerCase();
-setLang(browserLanguage.startsWith("es") ? "es" : browserLanguage.startsWith("en") ? "en" : "pt");
+const savedLanguage = localStorage.getItem(LANG_STORAGE_KEY);
+setLang(DASH_I18N[savedLanguage] ? savedLanguage : browserLanguage.startsWith("es") ? "es" : browserLanguage.startsWith("en") ? "en" : "pt");
 </script>
 </body>
 </html>

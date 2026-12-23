@@ -98,6 +98,7 @@ header{
 
 /* ───── sections ───── */
 section{padding:76px 0}
+#numerologa,#voucher,#pacotes,.plan{scroll-margin-top:96px}
 .eyebrow{
   display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
   color:var(--purple);background:var(--lavender-soft);
@@ -450,7 +451,7 @@ footer small{display:block;opacity:.55;font-size:.78rem;margin-top:14px;font-wei
 
     <div class="plans">
       <!-- ESSENCIAL -->
-      <div class="plan">
+      <div class="plan" id="carta-essencial">
         <p class="plan-tag" data-i18n="pl1_tag">Primeiro passo</p>
         <h3 data-i18n="pl1_name">Carta Essencial</h3>
         <ul>
@@ -468,7 +469,7 @@ footer small{display:block;opacity:.55;font-size:.78rem;margin-top:14px;font-wei
       </div>
 
       <!-- COMPLETA -->
-      <div class="plan featured">
+      <div class="plan featured" id="carta-completa">
         <span class="ribbon" data-i18n="pl2_ribbon">Mais escolhida</span>
         <p class="plan-tag" data-i18n="pl2_tag">Essência e ciclos de vida</p>
         <h3 data-i18n="pl2_name">Carta Completa</h3>
@@ -487,7 +488,7 @@ footer small{display:block;opacity:.55;font-size:.78rem;margin-top:14px;font-wei
       </div>
 
       <!-- PREMIUM -->
-      <div class="plan">
+      <div class="plan" id="carta-premium">
         <p class="plan-tag" data-i18n="pl3_tag">Experiência completa</p>
         <h3 data-i18n="pl3_name">Premium + Sessão</h3>
         <ul>
@@ -901,6 +902,7 @@ en:{
 
 let lang = 'pt';
 let lastResult = null;
+const LANG_STORAGE_KEY = 'numerologia-e-luz-lang';
 
 /* Detecta o idioma do navegador: en → inglês, es → espanhol, senão português */
 function detectLang(){
@@ -912,6 +914,7 @@ function detectLang(){
 
 function setLang(l){
   lang = l;
+  localStorage.setItem(LANG_STORAGE_KEY, l);
   document.documentElement.lang = l === 'pt' ? 'pt-BR' : (l === 'es' ? 'es-AR' : 'en');
   document.getElementById('btn-pt').classList.toggle('active', l==='pt');
   document.getElementById('btn-es').classList.toggle('active', l==='es');
@@ -1108,7 +1111,8 @@ function renderResult(r){
 
 injectEmailButtons();
 setupDateInputs();
-setLang(detectLang());   // detecta idioma do navegador (en/es/pt) e renderiza tudo
+const savedLang = localStorage.getItem(LANG_STORAGE_KEY);
+setLang(['pt','es','en'].includes(savedLang) ? savedLang : detectLang());
 </script>
 </body>
 </html>
