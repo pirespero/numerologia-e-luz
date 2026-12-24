@@ -1,21 +1,26 @@
-# numerologia-e-luz
+# Numerologia e Luz
 
-Site e dashboard multilíngue (**PT / ES / EN**) do projeto **Numerologia e Luz**.
+Site e dashboard estáticos em português (PT), espanhol (ES) e inglês (EN), com navegação entre `index.html` e `site/index.html` e idioma persistido no navegador.
 
-A ideia é manter duas frentes que conversam entre si: um dashboard em estilo Bento (em desenvolvimento na branch `feat/dash-bento`) e o site completo com navegação interna por âncoras.
+## Recursos
 
-## O que tem aqui
+- Dashboard Bento em `index.html`, com atalhos para a calculadora, contato, voucher e opções de cartas — sem preços.
+- Site completo em `site/index.html`, com navegação interna por âncoras e detalhes das cartas numerológicas.
+- A seção de voucher apresenta a opção de presente e encaminha a solicitação pelo WhatsApp; não há fluxo automático de resgate.
+- Imagens da marca em `assets/`, como `assets/anahi.jpg` e `assets/voucher.jpg`.
 
-- **Dashboard + site completo:** transição entre `index.html` e `site/index.html` mantendo o idioma escolhido pelo usuário (Português, Espanhol ou Inglês).
-- **Seções principais:**
-  - Detalhes de mapa/gráficos (no dashboard não exibimos preços, isso fica separado da visualização inicial).
-  - Área de vouchers e resgate.
-  - Contato direto.
-- **Identidade visual:** imagens e assets da marca ficam em `/assets/` (como `/assets/anahi.jpg`).
+A branch `feat/dash-bento` já está alinhada com `main`. Revise as alterações antes de qualquer merge futuro.
 
-## Como rodar localmente
+## Rodar localmente
 
-Por ser um projeto estático em HTML/CSS/JS, dá para abrir com qualquer servidor local simples. Se tiver Python instalado:
+Não há dependências nem etapa de build. Na raiz do projeto, rode:
 
 ```bash
 python3 -m http.server 8080
+```
+
+Abra <http://localhost:8080>. O site completo também pode ser acessado em <http://localhost:8080/site/>.
+
+## Publicação
+
+O projeto pode ser publicado na Cloudflare Pages usando a raiz do repositório como diretório de saída e sem comando de build. Não versione chaves, tokens, credenciais ou dados pessoais.

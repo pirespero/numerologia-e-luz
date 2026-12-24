@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Numerologia e Luz — Autoconhecimento através dos números</title>
-<meta name="description" content="Descubra seu Número de Destino e de Expressão gratuitamente. Numerologia Pitagórica: cartas numerológicas personalizadas em português e espanhol.">
+<meta name="description" content="Calculadora gratuita e cartas numerológicas personalizadas em português (PT), espanhol (ES) e inglês (EN).">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Karla:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -290,7 +290,7 @@ footer small{display:block;opacity:.55;font-size:.78rem;margin-top:14px;font-wei
       </svg>
       <span class="brand-name">Numerologia <em>e Luz</em></span>
     </a>
-    <nav class="nav-links" aria-label="Navegação">
+    <nav class="nav-links" data-i18n-aria="nav_aria" aria-label="Navegação">
       <a href="#sobre" data-i18n="nav_about">A Numerologia</a>
       <a href="#numerologa" data-i18n="nav_bio">Sobre Anahí</a>
       <a href="#calculadora" data-i18n="nav_calc">Cálculo grátis</a>
@@ -387,7 +387,7 @@ footer small{display:block;opacity:.55;font-size:.78rem;margin-top:14px;font-wei
           <span class="date-sep" aria-hidden="true">/</span>
           <input type="text" id="mes" inputmode="numeric" maxlength="2" placeholder="MM" data-i18n-aria="aria_month" aria-label="Mês">
           <span class="date-sep" aria-hidden="true">/</span>
-          <input type="text" id="ano" inputmode="numeric" maxlength="4" placeholder="AAAA" data-i18n-aria="aria_year" aria-label="Ano">
+          <input type="text" id="ano" inputmode="numeric" maxlength="4" placeholder="AAAA" data-i18n-ph="year_placeholder" data-i18n-aria="aria_year" aria-label="Ano">
         </div>
         <p class="hint" data-i18n="calc_date_hint">Dia, mês e ano — ex.: 15 / 05 / 1985.</p>
       </div>
@@ -605,6 +605,8 @@ window.addEventListener('load', () => {
 /* ───────────────── i18n ───────────────── */
 const I18N = {
 pt:{
+ page_title:"Numerologia e Luz — Autoconhecimento através dos números",
+ nav_aria:"Navegação",
  nav_about:"A Numerologia", nav_bio:"Sobre Anahí", nav_calc:"Cálculo grátis", nav_plans:"Cartas", nav_voucher:"Presente", nav_how:"Como funciona", nav_dash:"Atalhos",
  hero_luz:"e Luz",
  hero_sub:"Seu nome e sua data de nascimento guardam um mapa. A <strong>Numerologia Pitagórica</strong> traduz esses números em autoconhecimento, clareza e propósito.",
@@ -620,7 +622,7 @@ pt:{
  calc_name_hint:"Use o nome que está na sua certidão de nascimento.",
  calc_date_label:"Data de nascimento", calc_btn:"✦ Revelar meus números",
  calc_date_hint:"Dia, mês e ano — ex.: 15 / 05 / 1985.",
- aria_day:"Dia", aria_month:"Mês", aria_year:"Ano",
+ aria_day:"Dia", aria_month:"Mês", aria_year:"Ano", year_placeholder:"AAAA",
  bio_eyebrow:"Sobre", bio_title:"Anahí Picerno", bio_loc:"Numeróloga",
  bio:["Meu caminho para a Numerologia não aconteceu por acaso; foi uma resposta a algo que sempre existiu dentro de mim.",
  "Há quatro anos iniciei minha formação com uma numeróloga na Argentina. Naquela época eu buscava ferramentas para compreender melhor meu propósito de vida, mas logo percebi que a Numerologia era muito mais do que o estudo dos números: era uma linguagem que fazia sentido para mim de forma natural, uma maneira de compreender a energia e os ciclos das pessoas.",
@@ -673,6 +675,8 @@ pt:{
  email_subj_result:"Minha Carta Numerológica — Numerologia e Luz",
 },
 es:{
+ page_title:"Numerología y Luz — Autoconocimiento a través de los números",
+ nav_aria:"Navegación",
  nav_about:"La Numerología", nav_bio:"Sobre Anahí", nav_calc:"Cálculo gratis", nav_plans:"Cartas", nav_voucher:"Regalo", nav_how:"Cómo funciona", nav_dash:"Accesos",
  hero_luz:"y Luz",
  hero_sub:"Tu nombre y tu fecha de nacimiento guardan un mapa. La <strong>Numerología Pitagórica</strong> traduce esos números en autoconocimiento, claridad y propósito.",
@@ -688,7 +692,7 @@ es:{
  calc_name_hint:"Usá el nombre que figura en tu partida de nacimiento.",
  calc_date_label:"Fecha de nacimiento", calc_btn:"✦ Revelar mis números",
  calc_date_hint:"Día, mes y año — ej.: 15 / 05 / 1985.",
- aria_day:"Día", aria_month:"Mes", aria_year:"Año",
+ aria_day:"Día", aria_month:"Mes", aria_year:"Año", year_placeholder:"AAAA",
  bio_eyebrow:"Sobre", bio_title:"Anahí Picerno", bio_loc:"Numeróloga",
  bio:["Mi camino hacia la numerología no fue una casualidad, sino una respuesta a algo que siempre estuvo dentro de mí.",
  "Hace cuatro años comencé mi formación con una numeróloga en Argentina. Aunque en ese momento estaba buscando herramientas para comprender mejor mi propósito de vida, muy pronto descubrí que la numerología era mucho más que un estudio de números: era un lenguaje que me resultaba familiar, una forma natural de interpretar la energía y los ciclos de las personas.",
@@ -742,6 +746,8 @@ es:{
  plan_names:{"Essencial":"Esencial","Completa":"Completa","Premium + Sessão":"Premium + Sesión"}
 },
 en:{
+ page_title:"Numerologia e Luz — Self-knowledge through numbers",
+ nav_aria:"Navigation",
  nav_about:"Numerology", nav_bio:"About Anahí", nav_calc:"Free reading", nav_plans:"Charts", nav_voucher:"Gift", nav_how:"How it works", nav_dash:"Quick links",
  hero_luz:"& Light",
  hero_sub:"Your name and date of birth hold a map. <strong>Pythagorean Numerology</strong> translates these numbers into self-knowledge, clarity and purpose.",
@@ -757,7 +763,7 @@ en:{
  calc_name_hint:"Use the name that appears on your birth certificate.",
  calc_date_label:"Date of birth", calc_btn:"✦ Reveal my numbers",
  calc_date_hint:"Day, month and year — e.g.: 15 / 05 / 1985.",
- aria_day:"Day", aria_month:"Month", aria_year:"Year",
+ aria_day:"Day", aria_month:"Month", aria_year:"Year", year_placeholder:"YYYY",
  bio_eyebrow:"About", bio_title:"Anahí Picerno", bio_loc:"Numerologist",
  bio:["My path to Numerology did not happen by chance; it was a response to something that had always lived within me.",
  "Four years ago I began my training with a numerologist in Argentina. At the time I was looking for tools to better understand my life purpose, but I soon realized that Numerology was much more than the study of numbers: it was a language that made sense to me naturally, a way of understanding the energy and the cycles of people.",
@@ -920,6 +926,7 @@ function setLang(l){
   document.getElementById('btn-es').classList.toggle('active', l==='es');
   document.getElementById('btn-en').classList.toggle('active', l==='en');
   const t = I18N[l];
+  document.title = t.page_title;
   document.querySelectorAll('[data-i18n]').forEach(el=>{
     const k = el.getAttribute('data-i18n');
     if(t[k]) el.textContent = t[k];
